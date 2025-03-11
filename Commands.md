@@ -43,7 +43,7 @@ Define a Greek *text* and put its Latin transcription in clipboard N. (N must be
 ### latintextN
 Syntax: `latintextN` *text*
 
-Put the Latin transcription *text* in clipboard N. Examples: `latintext1 ueos`, `latintext2 ihsoyxristoy`. Note: Do not use any other character in the *text* than the letters [a-y](a--y-format), that is, do not use any spaces, either.
+Put the Latin transcription *text* in clipboard N. Examples: `latintext1 ueos`, `latintext2 ihsoyxristoy`. Note: Do not use any other character in the *text* than the letters [a-y](Glossary#a-y-format), that is, do not use any spaces, either.
 
 ### findN
 Syntax: `findN` *Bible*
