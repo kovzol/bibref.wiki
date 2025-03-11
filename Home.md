@@ -18,3 +18,5 @@ There are several research projects on this, and today it seems to be clear that
 This software project attempts to support finding citations of the Septuagint in the New Testament automatically. The work is based on [The SWORD Project](https://www.crosswire.org/sword/index.jsp).
 
 The bibref package offers several tools that help in comparing the verses of the Septuagint with the verses of the Greek New Testament. The tools consider the texts of full books of the Bible as one unit instead of considering just separated verses. The texts are provided by the SWORD project from the modules [LXX](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=LXX) and [SBLGNT](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=SBLGNT). In the newest versions the module [StatResGNT](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=StatResGNT) is also supported.
+
+* A detailed [Manual](Manual) is a work in progress.
