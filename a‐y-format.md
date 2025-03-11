@@ -1,0 +1,1 @@
+bibref internally uses Latin characters to store Greek letters. An a-y format text contains Latin characters from a till y, by using a natural mapping between the two alphabets. In some cases, when there is no corresponding letter, a sensible choice is used. The full conversion table is as follows:
