@@ -2,7 +2,7 @@ The bibref project has been started in 2020 declaring reproducible research as i
 
 Reproducibility meant that a command line driven approach is a requirement. Hence, bibref is mainly a command based tool. Its first versions were available only by having a command line interface. The newest version has a graphical user interface (GUI), but the command based concept is still important.
 
-* [Commands](Commands)
+* Available [Commands](Commands)
 
 This manual explains the main concepts of the program, presenting all the commands available in both interfaces.
 
