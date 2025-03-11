@@ -29,7 +29,7 @@ This list is ordered in logical order, not alphabetically.
 ### addbooks
 Syntax: `addbooks`
 
-Load the books of LXX, SBLGNT and StatResGNT (if any of these are available) in a [preindexed format](Technical#Indexing-the-bible-editions). Most commands (see below) require that these books are already loaded in such a format. Therefore, most features in the bibref program cannot be used before using this command. The command line version offers the `-a` option to load the books on the startup.
+Load the books of LXX, SBLGNT and StatResGNT (if any of these are available) in a [preindexed format](Technical-details#Indexing-the-bible-editions). Most commands (see below) require that these books are already loaded in such a format. Therefore, most features in the bibref program cannot be used before using this command. The command line version offers the `-a` option to load the books on the startup.
 
 This command does not require any parameters. Its only possible usage is: `addbooks`.
 
