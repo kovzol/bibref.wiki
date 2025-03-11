@@ -64,8 +64,15 @@ Search for the given *passage* in the given *book* in the given *Bible* edition 
 
 The `lookupN` command requires to have the books already loaded via the `addbooks` command first.
 
+### `tokens` *Bible* *book* *verse*
+Search for the given *verse* in the given *book* in the given *Bible* edition (similarly to the command `lookup`), but the output is shown in a tokenized form. Tokens are usually words or set of words. Currently, tokenization is done via [Strong's numbers](https://en.wikipedia.org/wiki/Strong%27s_Concordance) and read from the modules given in the SWORD library. Not all modules provide the Strong's numbers, for example, SBLGNT does not have this feature (but StatResGNT has).
+
+Examples: `tokens LXX Genesis 1:1` gives the list 1722 746 4160 3588 2316 3588 3772 2532 3588 1093, or `tokens StatResGNT Matthew 1:2" gives the list 11 1080 3588 2464 2464 1161 1080 3588 2384 2384 1161 1080 3588 2455 2532 3588 80 846 (this latter can be checked at the [collation page of StatResGNT](https://greekcntr.org/collation/index.htm?v=40001002)).
+
+The `tokens` command requires to have the books already loaded via the `addbooks` command first.
+
 ### `search` *Bible* *token1* *token2* ... *tokenN* *maxlength*
-Search for the given set of tokens on a maximal length of *maxlength* in the given *Bible* edition. Tokens are usually words or set of words.  Currently, tokenization is done via [Strong's numbers](https://en.wikipedia.org/wiki/Strong%27s_Concordance) and read from the modules given in the SWORD library. Not all modules provide the Strong's numbers, for example, SBLGNT does not have this feature.
+Search for the given set of tokens on a maximal length of *maxlength* in the given *Bible* edition.
 
 Using tokens may help checking the text from a different point of view. Example: `search LXX 2744 1722 2962 6` returns 3 occurrences which means that the tokens [2744](https://biblehub.com/greek/2744.htm) (kauchaomai: to boast, to glory, to exult), [1722](https://biblehub.com/greek/2744.htm) (en: in, on, at, by, with, among) and [2962](https://biblehub.com/greek/2962.htm) (kurios: Lord, master, owner) can be found on 6-long tokenlist only three times: twice in Sirach 39:8 (in the tokenlist 846 846 3809 1319 846 2532 1722 3551 1242 2962 2744) and once in Jeremiah 9:22 (in the tokenlist 3592 3004 2962 3361 2744 3588 4680 1722 3588 4678 846 2532 3361 2744 3588 2478 1722 3588 2479 846 2532 3361 2744 3588 4145 1722 3588 4149 846). In Sirach 39:8 the first occurrence is from 2532 till 2744 and the second one begins with 1722 and ends with the token 134 which is the first token in Sirach 39:9 (both list consists of 6 tokens).
 
@@ -90,3 +97,57 @@ Example: Assumed that clipboard 1 contains the first 10 Greek letters of LXX, **
 
 The `minunique1` command requires to have the books already loaded via the `addbooks` command first. This command cannot be used for clipboard 2.
 
+### `extend` *Bible1* *Bible2* *book2* *passage2*
+Extend the given passage in *Bible2* according to the longest possible quotation from *Bible1*, based on the text of *book2* in *passage2*. (In most cases `LXX` is used for *Bible1* and `SBLGNT` for *Bible2*.)
+
+This command is useful to extend a New Testament passage to the longest possible text that may be a verbatim quotation of an Old Testament passage. Examples: `extend LXX StatResGNT Romans 3:12` and `extend LXX StatResGNT Romans 3:13` (and other inputs) result in an extension of the New Testament passage into StatResGNT Romans 3:11+23 3:19-91, because a longer passage through these 9 verses are present letter by letter in LXX Psalms 13:2+71 13:4-100.
+
+The `extend` command requires to have the books already loaded via the `addbooks` command first.
+
+### `psalminfo` *Bible* *number*
+Show the number of verses in Psalm *number* in the given *Bible*. Example: `psalminfo LXX 13` returns 7. The purpose of this command is to allow handling Psalms like different books in bibref, because they are separated in the manuscripts (not like other books).
+
+The `psalminfo` command requires to have the books already loaded via the `addbooks` command first.
+
+### `getrefs` *Bible2* *Bible1* *book1* *passage1*
+Search for references in *Bible2* on the passage in *Bible1* in book *book1* in *passage1*. Usually `SBLGNT` or `StatResGNT` stands for *Bible2* and `LXX` for *Bible1*. If *book1* is `Psalms`, the passage can also be its number only.
+
+Example: `getrefs StatResGNT LXX Psalms 2` gives several results, the last matches are the longest, including Acts 4:25+58 4:26 (length 131), Hebrews 5:5+70 5:5 (length 32) and Hebrews 1:5+26 1:5-53 (length 32), and also Acts 13:33+88 13:33 (length 32). The latter three matches correspond to the same words of Psalm 2, and the former one is also a confirmable match. On the other hand, several other (shorter) occurrences are false positive and should be ignored by the user, but the computer cannot decide if they are relevant or not.
+
+The `getrefs` command requires to have the books already loaded via the `addbooks` command first. The results may be displayed just after a while, depending on how long *passage1* is. With more memory, it is possible to process several thousands of characters in one turn, but for very large inputs bibref may run out of memory and exit without informing the user. Therefore, it is suggested that just a couple of verses should be given as input unless you know what you are doing.
+
+### `maxresults` *number*
+Set the maximal amount of results to be shown to *number*. To avoid getting an extremely high number of results on search-related commands, by default this is limited to 100. Example: `maxresults 5`.
+
+### `compare12`
+Compare the two clipboards with a 2-long substring-fingerprint (2-shingles) check, best match is reached at 1/(length1+length2). For more information, see Leskovec, Rajamaran, Ullman: Mining of massive datasets, Cambridge Univ. Press, 2014.
+
+This command does not require any parameters. Its only possible usage is `compare12`. Example: We assume that clipboard 1 contains **abc** and clipboard2 contains **abcd**. Now `compare12` returns 28.57% for the difference.
+
+### `jaccard12`
+Compare the two clipboards the same way how `compare12` does but use the "Jaccard similarity for bags" algorithm, best match is reached at 0. For more information, see Leskovec, Rajamaran, Ullman: Mining of massive datasets, Cambridge Univ. Press, 2014, p. 77, footnote 2. We redefine the union of bags, then, we compute the Jaccard distance.
+
+This command does not require any parameters. Its only possible usage is `jaccard12`. Example: We assume that clipboard 1 contains **abc** and clipboard2 contains **abcd**. Now `jaccard12` returns 33.33% for the difference.
+
+The bibref program has a preference to use the Jaccard difference, mainly in the statement analysis (see below).
+
+### `sql` *switch*
+Set some outputs to be shown also as an SQL query if *switch* is `on`. This command is supported only in the command line version. Since it is deprecated, it may be removed in future versions. Examples: `sql on` or `sql off`. By default, this option is switched off.
+
+### `colors` *switch*
+Show some outputs colored if *switch* is `on`. This command is supported only in the command line version. Usually, error messages are printed in red, Old Testament passages in yellow and New Testament passages in cyan, if the option is set to `on`. Examples: `colors on` or `colors off`.
+
+### `statement` *text*
+Analyze the given statement given in *text*.
+
+Statements are complex constructions written in a language called BRST, close to English, similar to the [SQL](https://en.wikipedia.org/wiki/SQL) programming language. They claim correspondence between Old Testament and New Testament passages with arguments that are based on verbatim matches or low Jaccard distances.
+
+* See explanation of the [BRST language](Statements).
+
+The `statement` command requires to have the books already loaded via the `addbooks` command first, otherwise the evidences cannot be checked. This command implicitly uses several other commands like `lookupN`, `rawN` and `findN`.
+
+### `help` *command*
+Show some hints on usage of *command*, or get general help if no parameter is given. This command is supported only in the command line version.
+
+### `quit`
+Exit the bibref program.
