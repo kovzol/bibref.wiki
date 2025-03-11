@@ -26,69 +26,95 @@ In all commands the *Bible* parameter can be either `LXX`, `SBLGNT`, `StatResGNT
 
 This list is ordered in logical order, not alphabetically.
 
-### `addbooks`
+### addbooks
+Syntax: `addbooks`
+
 Load the books of LXX, SBLGNT and StatResGNT (if any of these are available) in a [preindexed format](Indexing). Most commands (see below) require that these books are already loaded in such a format. Therefore, most features in the bibref program cannot be used before using this command. The command line version offers the `-a` option to load the books on the startup.
 
 This command does not require any parameters. Its only possible usage is: `addbooks`.
 
 On the command line platforms, the `addbooks` command creates a database for the readline library to support autocompletion when typing. For example, it is enough to type `St` and press the TAB button to get the keyword `StatResGNT`. On certain command line platforms, pressing the TAB button twice results in showing all possible keywords for autocompletion.
 
-### `textN` *text*
+### textN
+Syntax: `textN` *text*
+
 Define a Greek *text* and put its Latin transcription in clipboard N. (N must be either 1 or 2.) Examples: `text1 θεος`, `text2 Ιησου Χριστου`.
 
-### `latintextN` *text*
+### latintextN
+Syntax: `latintextN` *text*
+
 Put the Latin transcription *text* in clipboard N. Examples: `latintext1 ueos`, `latintext2 ihsoyxristoy`. Note: Do not use any other character in the *text* than the letters [a-y](a--y-format), that is, do not use any spaces, either.
 
-### `findN` *Bible*
+### findN
+Syntax: `findN` *Bible*
+
 Search for the text of clipboard N in the given *Bible*. Example: `find1 LXX`, `find2 StatResGNT`.
 
 This command requires to have the books already loaded via the `addbooks` command first.
 
-### `lengthN`
+### lengthN
+Syntax: `lengthN`
+
 Compute the length of the text in clipboard N.
 
 This command does not require any parameters. Its only possible usage is either `length1` or `length2`.
 
-### `printN`
+### printN
+Syntax: `printN`
+
 Show the Greek text in clipboard N (without punctuation and spaces).
 
 This command does not require any parameters. Its only possible usage is either `print1` or `print2`.
 
-### `lookup` *Bible* *book* *verse*
+### lookup
+Syntax: `lookup` *Bible* *book* *verse*
+
 Search for the given *verse* in the given *book* in the given *Bible*. Here *Bible* can be any edition that is already [installed as a module](https://www.crosswire.org/sword/modules/ModDisp.jsp?modType=Bibles) on the computer. In usual installations of bibref, the possible *Bible* editions are `LXX`, `SBLGNT` and `StatResGNT`. Advanced users may install additional modules via the SWORD library.
 
 Depending on the *Bible* edition, sometimes there may be strange results if the *verse* is given incorrectly. For example, `lookup KJV Matthew 28:21` and `lookup KJV Mark 1:1` both give the text `The beginning of the gospel of Jesus Christ, the Son of God;`, however, this belongs clearly only to Mark 1:1. This issue is related to the SWORD library (and its modules), that is, we do not consider it as an error.
 
-### `lookupN` *Bible* *book* *passage*
+### lookupN
+Syntax: `lookupN` *Bible* *book* *passage*
+
 Search for the given *passage* in the given *book* in the given *Bible* edition and put its Latin transcription in clipboard N. Example: `lookup2 StatResGNT Mark 1:1`. Here `lookup2 StatResGNT Matthew 28:21` will give an error.
 
 The `lookupN` command requires to have the books already loaded via the `addbooks` command first.
 
-### `tokens` *Bible* *book* *verse*
+### tokens
+Syntax: `tokens` *Bible* *book* *verse*
+
 Search for the given *verse* in the given *book* in the given *Bible* edition (similarly to the command `lookup`), but the output is shown in a tokenized form. Tokens are usually words or set of words. Currently, tokenization is done via [Strong's numbers](https://en.wikipedia.org/wiki/Strong%27s_Concordance) and read from the modules given in the SWORD library. Not all modules provide the Strong's numbers, for example, SBLGNT does not have this feature (but StatResGNT has).
 
 Examples: `tokens LXX Genesis 1:1` gives the list 1722 746 4160 3588 2316 3588 3772 2532 3588 1093, or `tokens StatResGNT Matthew 1:2" gives the list 11 1080 3588 2464 2464 1161 1080 3588 2384 2384 1161 1080 3588 2455 2532 3588 80 846 (this latter can be checked at the [collation page of StatResGNT](https://greekcntr.org/collation/index.htm?v=40001002)).
 
 The `tokens` command requires to have the books already loaded via the `addbooks` command first.
 
-### `search` *Bible* *token1* *token2* ... *tokenN* *maxlength*
+### search
+Syntax: `search` *Bible* *token1* *token2* ... *tokenN* *maxlength*
+
 Search for the given set of tokens on a maximal length of *maxlength* in the given *Bible* edition.
 
 Using tokens may help checking the text from a different point of view. Example: `search LXX 2744 1722 2962 6` returns 3 occurrences which means that the tokens [2744](https://biblehub.com/greek/2744.htm) (kauchaomai: to boast, to glory, to exult), [1722](https://biblehub.com/greek/2744.htm) (en: in, on, at, by, with, among) and [2962](https://biblehub.com/greek/2962.htm) (kurios: Lord, master, owner) can be found on 6-long tokenlist only three times: twice in Sirach 39:8 (in the tokenlist 846 846 3809 1319 846 2532 1722 3551 1242 2962 2744) and once in Jeremiah 9:22 (in the tokenlist 3592 3004 2962 3361 2744 3588 4680 1722 3588 4678 846 2532 3361 2744 3588 2478 1722 3588 2479 846 2532 3361 2744 3588 4145 1722 3588 4149 846). In Sirach 39:8 the first occurrence is from 2532 till 2744 and the second one begins with 1722 and ends with the token 134 which is the first token in Sirach 39:9 (both list consists of 6 tokens).
 
 The `search` command requires to have the books already loaded via the `addbooks` command first.
 
-### `raw` *Bible* *book* *start* *length*
+### raw
+Syntax: `raw` *Bible* *book* *start* *length*
+
 Show the raw Latin a-y transcription of a passage in the given *book* in the given *Bible* edition, beginning with the *start* position on *length* characters. Examples: `raw LXX Genesis 1 10` gives the first 10 Greek letters of LXX, and `raw LXX Genesis 150792 10` gives the last 10 Greek letters in the same book.
 
 The `raw` command requires to have the books already loaded via the `addbooks` command first.
 
-### `rawN` *Bible* *book* *start* *length*
+### rawN
+Syntax: `rawN` *Bible* *book* *start* *length*
+
 Put a passage in the given *book* in the given *Bible* edition, beginning with the *start* position on *length* characters, in clipboard N. Example: `raw1 LXX Genesis 1 10` puts the first 10 Greek letters of LXX in clipboard 1.
 
 The `rawN` command requires to have the books already loaded via the `addbooks` command first.
 
-### `minunique1` *Bible*
+### minunique1
+Syntax: `minunique1` *Bible*
+
 Search for minimal unique passages in clipboard 1 in the given *Bible* edition.
 
 Assumed that clipboard 1 contains some text, possibly unique in the *Bible* edition. We are searching for all texts that are subtexts (with terminology of computer science: [substrings](https://en.wikipedia.org/wiki/Substring)) of it, but still unique. This may be mandatory when a text from the Old Testament is to be searched in the New Testament, but it is too long to be present as verbatim text.
@@ -97,57 +123,79 @@ Example: Assumed that clipboard 1 contains the first 10 Greek letters of LXX, **
 
 The `minunique1` command requires to have the books already loaded via the `addbooks` command first. This command cannot be used for clipboard 2.
 
-### `extend` *Bible1* *Bible2* *book2* *passage2*
+### extend
+Syntax: `extend` *Bible1* *Bible2* *book2* *passage2*
+
 Extend the given passage in *Bible2* according to the longest possible quotation from *Bible1*, based on the text of *book2* in *passage2*. (In most cases `LXX` is used for *Bible1* and `SBLGNT` for *Bible2*.)
 
 This command is useful to extend a New Testament passage to the longest possible text that may be a verbatim quotation of an Old Testament passage. Examples: `extend LXX StatResGNT Romans 3:12` and `extend LXX StatResGNT Romans 3:13` (and other inputs) result in an extension of the New Testament passage into StatResGNT Romans 3:11+23 3:19-91, because a longer passage through these 9 verses are present letter by letter in LXX Psalms 13:2+71 13:4-100.
 
 The `extend` command requires to have the books already loaded via the `addbooks` command first.
 
-### `psalminfo` *Bible* *number*
+### psalminfo
+Syntax: `psalminfo` *Bible* *number*
+
 Show the number of verses in Psalm *number* in the given *Bible*. Example: `psalminfo LXX 13` returns 7. The purpose of this command is to allow handling Psalms like different books in bibref, because they are separated in the manuscripts (not like other books).
 
 The `psalminfo` command requires to have the books already loaded via the `addbooks` command first.
 
-### `getrefs` *Bible2* *Bible1* *book1* *passage1*
+### getrefs
+Syntax: `getrefs` *Bible2* *Bible1* *book1* *passage1*
+
 Search for references in *Bible2* on the passage in *Bible1* in book *book1* in *passage1*. Usually `SBLGNT` or `StatResGNT` stands for *Bible2* and `LXX` for *Bible1*. If *book1* is `Psalms`, the passage can also be its number only.
 
 Example: `getrefs StatResGNT LXX Psalms 2` gives several results, the last matches are the longest, including Acts 4:25+58 4:26 (length 131), Hebrews 5:5+70 5:5 (length 32) and Hebrews 1:5+26 1:5-53 (length 32), and also Acts 13:33+88 13:33 (length 32). The latter three matches correspond to the same words of Psalm 2, and the former one is also a confirmable match. On the other hand, several other (shorter) occurrences are false positive and should be ignored by the user, but the computer cannot decide if they are relevant or not.
 
 The `getrefs` command requires to have the books already loaded via the `addbooks` command first. The results may be displayed just after a while, depending on how long *passage1* is. With more memory, it is possible to process several thousands of characters in one turn, but for very large inputs bibref may run out of memory and exit without informing the user. Therefore, it is suggested that just a couple of verses should be given as input unless you know what you are doing.
 
-### `maxresults` *number*
+### maxresults
+Syntax: `maxresults` *number*
+
 Set the maximal amount of results to be shown to *number*. To avoid getting an extremely high number of results on search-related commands, by default this is limited to 100. Example: `maxresults 5`.
 
-### `compare12`
+### compare12
+Syntax: `compare12`
+
 Compare the two clipboards with a 2-long substring-fingerprint (2-shingles) check, best match is reached at 1/(length1+length2). For more information, see Leskovec, Rajamaran, Ullman: Mining of massive datasets, Cambridge Univ. Press, 2014.
 
 This command does not require any parameters. Its only possible usage is `compare12`. Example: We assume that clipboard 1 contains **abc** and clipboard2 contains **abcd**. Now `compare12` returns 28.57% for the difference.
 
-### `jaccard12`
+### jaccard12
+Syntax: `jaccard12`
+
 Compare the two clipboards the same way how `compare12` does but use the "Jaccard similarity for bags" algorithm, best match is reached at 0. For more information, see Leskovec, Rajamaran, Ullman: Mining of massive datasets, Cambridge Univ. Press, 2014, p. 77, footnote 2. We redefine the union of bags, then, we compute the Jaccard distance.
 
 This command does not require any parameters. Its only possible usage is `jaccard12`. Example: We assume that clipboard 1 contains **abc** and clipboard2 contains **abcd**. Now `jaccard12` returns 33.33% for the difference.
 
 The bibref program has a preference to use the Jaccard difference, mainly in the statement analysis (see below).
 
-### `sql` *switch*
+### sql
+Syntax: `sql` *switch*
+
 Set some outputs to be shown also as an SQL query if *switch* is `on`. This command is supported only in the command line version. Since it is deprecated, it may be removed in future versions. Examples: `sql on` or `sql off`. By default, this option is switched off.
 
-### `colors` *switch*
+### colors
+Syntax: `colors` *switch*
+
 Show some outputs colored if *switch* is `on`. This command is supported only in the command line version. Usually, error messages are printed in red, Old Testament passages in yellow and New Testament passages in cyan, if the option is set to `on`. Examples: `colors on` or `colors off`.
 
-### `statement` *text*
+### statement
+Syntax: `statement` *text*
+
 Analyze the given statement given in *text*.
 
-Statements are complex constructions written in a language called BRST, close to English, similar to the [SQL](https://en.wikipedia.org/wiki/SQL) programming language. They claim correspondence between Old Testament and New Testament passages with arguments that are based on verbatim matches or low Jaccard distances.
+Statements are complex constructions, usually consisting of several lines. They are written in a language called BRST, close to English, similar to the [SQL](https://en.wikipedia.org/wiki/SQL) programming language. They claim correspondence between Old Testament and New Testament passages with arguments that are based on verbatim matches or low Jaccard distances. The bibref program can parse such statements syntactically and semantically, and it gives an analysis of the result. Also, a correspondence diagram can be created and obtained in [GraphViz](https://graphviz.org) format (which can be displayed or exported).
 
 * See explanation of the [BRST language](Statements).
 
 The `statement` command requires to have the books already loaded via the `addbooks` command first, otherwise the evidences cannot be checked. This command implicitly uses several other commands like `lookupN`, `rawN` and `findN`.
 
-### `help` *command*
+### help
+Syntax: `help` *command*
+
 Show some hints on usage of *command*, or get general help if no parameter is given. This command is supported only in the command line version.
 
-### `quit`
+### quit
+Syntax: `quit`
+
 Exit the bibref program.
