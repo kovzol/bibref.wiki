@@ -32,7 +32,8 @@ We provide some [hints](https://github.com/kovzol/bibref/blob/master/qt/README.m
 
 The following commands should be entered on command line:
 ```commandline
-sudo apt install libsword-common libsword-dev libreadline-dev libboost-dev libboost-filesystem-dev git cmake build-essential pkg-config
+sudo apt install libsword-common libsword-dev libreadline-dev libboost-dev libboost-filesystem-dev \
+ git cmake build-essential pkg-config bison flex
 git clone https://github.com/kovzol/bibref.git
 cd bibref
 mkdir build
