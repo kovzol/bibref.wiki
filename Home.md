@@ -21,3 +21,5 @@ The bibref package offers several tools that help in comparing the verses of the
 
 * A detailed [Manual](Manual) is a work in progress.
 * See also [Zoltán Kovács's blog](https://matek.hu/zoltan/blog-topics.php?t=b) on steps of the development of bibref.
+
+Some [examples](https://github.com/kovzol/bibref/blob/master/examples) are provided. See also [an incomplete draft (in Hungarian)](https://github.com/kovzol/bibref/blob/master/docs/hu/bibref.pdf) on the purpose of the commands. Also, a work-in-progress database can be found in [docs/common](https://github.com/kovzol/bibref/blob/master/docs/common) which aims at collecting all quotations. (As of January 2025, this database has been obsoleted and the statements in the [statements/SBLGNT](https://github.com/kovzol/bibref/blob/master/statements/SBLGNT) folder are considered official.)
