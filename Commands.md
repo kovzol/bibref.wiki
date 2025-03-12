@@ -43,7 +43,7 @@ Define a Greek *text* and put its Latin transcription in clipboard N. (N must be
 ### latintextN
 Syntax: `latintextN` *text*
 
-Put the Latin transcription *text* in clipboard N. Examples: `latintext1 ueos`, `latintext2 ihsoyxristoy`. Note: Do not use any other character in the *text* than the letters [a-y](Glossary#a-y-format), that is, do not use any spaces, either.
+Put the Latin transcription *text* in clipboard N. Examples: `latintext1 ueos`, `latintext2 ihsoyxristoy`. Note: Do not use any other character in the *text* than the letters [a-z](Glossary#a-z-format), that is, do not use any spaces, either.
 
 ### findN
 Syntax: `findN` *Bible*
@@ -101,7 +101,7 @@ The `search` command requires to have the books already loaded via the `addbooks
 ### raw
 Syntax: `raw` *Bible* *book* *start* *length*
 
-Show the raw Latin [a-y](Glossary#a-y-format) transcription of a passage in the given *book* in the given *Bible* edition, beginning with the *start* position on *length* characters. Examples: `raw LXX Genesis 1 10` gives the first 10 Greek letters of LXX, and `raw LXX Genesis 150792 10` gives the last 10 Greek letters in the same book.
+Show the raw Latin [a-z](Glossary#a-z-format) transcription of a passage in the given *book* in the given *Bible* edition, beginning with the *start* position on *length* characters. Examples: `raw LXX Genesis 1 10` gives the first 10 Greek letters of LXX, and `raw LXX Genesis 150792 10` gives the last 10 Greek letters in the same book.
 
 The `raw` command requires to have the books already loaded via the `addbooks` command first.
 
