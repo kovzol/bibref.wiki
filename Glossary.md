@@ -1,11 +1,17 @@
-## a-y format
+## a-z format
 
-bibref internally uses Latin characters to store Greek letters. An a-y format text contains Latin characters from `a` till `y`, by using a natural mapping between the two alphabets. In some cases, when there is no corresponding letter, a sensible choice is used. The full conversion table is as follows:
+bibref internally uses Latin characters to store Greek letters. An a-z format text contains Latin characters from `a` till `z`, by using a natural mapping between the two alphabets, based on Greek keyboard layouts. The full conversion table is as follows:
 
 α|β|γ|δ|ε|ζ|η|θ|ι|κ|λ|μ|ν|ξ|ο|π|ρ|σ|τ|υ|φ|χ|ψ|ω
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-a|b|g|d|e|q|h|u|i|k|l|m|n|j|o|p|r|s|t|y|f|x|c|v
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+a|b|g|d|e|z|h|u|i|k|l|m|n|j|o|p|r|s|t|y|f|x|c|v
 
-The Latin character `w` is not used, and `z` is either unused. This mapping is based mostly on Greek keyboard layouts, except for `ζ` which should be `z`, but for programmatical reasons it is useful to save one character if `z` is unused. In fact, `w` was used to be mapped in former versions of bibref, to the Greek `ς` (which appears at the end of the word), but since this is not definitely distinguished in the manuscripts, appearance of the sigma letter is unified now (as `σ`, that is, it is always converted to an `s`).
+The Latin character `q` is not used (but for backward compatibility, it is an alternative notation for `ζ`). In fact, `w` can also be used and it is mapped to the Greek `ς` (which appears at the end of the word), but since this is not definitely distinguished in the old manuscripts, appearance of the sigma letters is unified as `σ`, and it is always converted to an `s`. (So, the letter `ς` has no substantial role in bibref.)
+
+That is, when converting back from a-z to Greek, the following table is used:
+
+a|b|c|d|e|f|g|h|i|j|k|l|m|n|o|p|q|r|s|t|u|v|w|x|y|z
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+α|β|ψ|δ|ε|φ|γ|η|ι|ξ|κ|λ|μ|ν|ο|π|ζ|ρ|σ|τ|θ|ω|ς|χ|υ|ζ
 
 Punctuation and spaces are not present in old manuscripts, and also diacritics missing. These extra pieces of information are simply omitted in the program.
