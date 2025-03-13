@@ -36,6 +36,12 @@ No statement can give a mathematically correct "proof" on such ideas that the Ne
 
 Statements do not even claim that a New Testament author willingly quoted the Old Testament. In some cases, it is very difficult to decide that a passage is indeed a quotation or just an allusion. Researchers should make such decisions by analyzing the text with other methods than computer based string matching.
 
+## Definition of the BRST language
+
+The actual format of statements is defined in a grammar written in flex (lexer) and bison (grammar).
+
+* See the [grammar definition](Technical-details#BRST-language) for more details.
+
 ## Machine analysis
 
 bibref has built-in algorithms to analyze the given statement:
