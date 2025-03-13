@@ -17,6 +17,8 @@ The two clipboards play an important role in the program. They can contain short
 
 The output window shows the output of the commands that can be called from the menu system.
 
+The status row gives some immediate feedback by the program on certain user interactions.
+
 ## The main menu
 
 The main menu consists of several menus.
@@ -67,3 +69,50 @@ The main menu consists of several menus.
 * **About Qt...**: Show the version of the Qt framework being used by bibref.
 
 ## The Statement Editor
+
+<img width="880" alt="image" src="https://github.com/user-attachments/assets/f0ca457b-d97d-4abc-84db-538177f47fd7" />
+
+The Statement Editor window consists of three parts (from top to bottom):
+
+* The statement menu
+* The editor area
+* The status row
+
+An explanation of the options of the statement menu can be found below.
+
+The editor area shows the currently edited statement with syntax highlighting.
+
+The status row shows the current row and column position of the cursor (Row and Col).
+
+## The statement menu
+
+### File menu
+
+* **New**: The editor area is cleared. Note that the text in the area cannot be recovered.
+* **Open...**: Open a statement from file. Currently, two folders are provided: the SBLGNT and StatResGNT folders. They contain statements in correspondence with the given Bible edition and the LXX module.
+
+### Prove menu
+
+* **Parse**: Parse the statement in the editor area, open a popup dialog window, and give a short summary of the number successful checks of the line-by-line analysis, and also give the number of warnings and errors.
+
+<img width="652" alt="image" src="https://github.com/user-attachments/assets/b5ceb7cd-ed18-4115-981c-510eb0cf07e9" />
+
+  If there are no errors, the following options are shown:
+
+  - **Visualize**: Show a [visual diagram](Statement-diagrams) of the statement in a separate window:
+
+  <img width="490" alt="image" src="https://github.com/user-attachments/assets/657412ab-8993-447c-9acb-0a29680c7e7d" />
+
+  - **Export graph**: Open a new page in the default web browser and use an [online GraphViz service](https://dreampuf.github.io/GraphvizOnline/?engine=dot#digraph%20%7B%0A%20nodesep%3D0.1%3B%0A%20node%20%5Bshape%3Dbox%2Ccolor%3D%22%238080ff%22%2Cstyle%3Dfilled%2Cheight%3D0.4%2Cwidth%3D0.4%2Cfontsize%3D14%5D%3B%0A%20subgraph%20cluster_OT1%20%7B%0A%20%20tooltip%3D%22%20%22%3B%20style%3Dfilled%3B%20color%3Dtransparent%3B%20fillcolor%3D%22%23ffff80%3Awhite%22%3B%0A%20%20edge%20%5Barrowhead%3Dnone%2Cminlen%3D0%2Ctooltip%3D%22%20%22%5D%3B%0A%20%20otlabel1%20%5Blabel%3D%22Psalms%20101%3A26%22%2Ccolor%3Dtransparent%2Ctooltip%3D%22%20%22%5D%3B%0A%20%20i5%20%5Blabel%3D209%2Cfillcolor%3Dgreen%2Cfontcolor%3Dgold%2Ctooltip%3D%22katarxassykyriethnghneuemelivsaskaiergatvnxeirvnsoyeisinoioyranoiaytoiapoloyntaisydediameneiskaipantesvsimationpalaivuhsontaikaivseiperibolaionallajeisaytoyskaiallaghsontaisydeoaytoseikaitaethsoyoykekleicoysin%22%5D%3B%0A%20%20i5%3B%0A%20%20otlabel1-%3Ei5%20%5Bstyle%3Dinvis%5D%3B%0A%20%7D%0A%20subgraph%20cluster_NT%20%7B%0A%20%20tooltip%3D%22%20%22%3B%20style%3Dfilled%3B%20color%3Dtransparent%3B%20fillcolor%3D%22%2380ffff%3Awhite%22%3B%0A%20%20edge%20%5Barrowhead%3Dnone%2Cminlen%3D0%2Ctooltip%3D%22%20%22%5D%3B%0A%20%20ntlabel%20%5Blabel%3D%22Hebrews%201%3A10%2B3%22%2Ccolor%3Dtransparent%2Ctooltip%3D%22%20%22%5D%3B%0A%20%20nt0%20%5Blabel%3D11%2Cfontcolor%3D%22%23dddddd%22%2Cfillcolor%3D%22%239999ff%22%2Ctooltip%3D%22ueoslalhsas%22%5D%3B%0A%20%20nt1%20%5Blabel%3D842%2Cfontcolor%3D%22%23dddddd%22%2Cfillcolor%3Dwhite%2Ccolor%3D%22%23ccccff%22%2Ctooltip%3D%22%20%22%5D%3B%0A%20%20nt2%20%5Blabel%3D3%2Cfontcolor%3D%22%23dddddd%22%2Cfillcolor%3D%22%239999ff%22%2Ctooltip%3D%22kai%22%5D%3B%0A%20%20nt3%20%5Blabel%3D217%2Ctooltip%3D%22sykatarxaskyriethnghneuemelivsaskaiergatvnxeirvnsoyeisinoioyranoiaytoiapoloyntaisydediameneiskaipantesvsimationpalaivuhsontaikaivseiperibolaionelijeisaytoysvsimationkaiallaghsontaisydeoaytoseikaitaethsoyoykekleicoysin%22%2Cfillcolor%3D%22%23008700%22%2Cfontcolor%3Dwhite%5D%3B%0A%20%20nt0-%3Ent1-%3Ent2-%3Ent3%3B%0A%20%20ntlabel-%3Ent0%20%5Bstyle%3Dinvis%5D%3B%0A%20%7D%0A%20nt3-%3Ei5%20%5Barrowhead%3Dvee%2Ctooltip%3D%22%20%22%2Cheadlabel%3D%226%25%22%2Cfontcolor%3Dred%2Clabeldistance%3D3%2Cfontsize%3D12%2Cheadtooltip%3D%22%20%22%2Cconstraint%3D0%2Ccolor%3Dgreen%5D%3B%0A%20ntlabel-%3Eotlabel1%20%5Bstyle%3Dinvis%5D%3B%0A%7D%0A) to show the exported [GraphViz](https://graphviz.org) code and its graphical output. Note that this export gives more details about the sentence, because the diagram in the **Visualize** window cannot show the contents of the displayed fragments (only their lengths are shown).
+
+  - **Show Details...**: Extend the dialog window and show a quick overview of the line-by-line analysis by providing its full output.
+    <img width="652" alt="image" src="https://github.com/user-attachments/assets/fd7367c7-16d1-45b0-8c01-20fde419d4ac" />
+
+    The analysis can be hidden by choosing **Hide Details...**.
+  - **Back to Editor**: Close the popup dialog window.
+
+* **Analyse**: Open a window that shows a detailed view of the line-by-line analysis of the statement:
+  
+  ![image](https://github.com/user-attachments/assets/a2f4d3da-f33c-4393-b7be-98c80da60411)
+
+  The view shows the information in columns. When a message is hovered with the mouse, a detailed description will be shown. When clicking on the `>` button, the cursor will be moved to the corresponding character in the Statement Editor and the full row before it will be selected.
