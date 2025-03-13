@@ -49,7 +49,41 @@ Finally enter the command
 ```
 to start the program with a user friendly command line interface (with colors). The option `-h` gives you the full list of the available command line arguments.
 
-#### Web version, Windows and macOS versions
+#### Web version
+
+Before building the web version, you need to build the native Linux version (see above). Then run: `echo quit | ./bibref -a` to create the database cache.
+
+Now, you need to install [emscripten](https://emscripten.org), a C/C++ cross-compiler for the web, and activate it:
+```commandline
+git clone https://github.com/emscripten-core/emsdk.git
+cd emsdk
+./emsdk install 4.0.3
+./emsdk activate 4.0.3
+cd ..
+. emsdk/emsdk_env.sh
+```
+In addition, you need to download and compile the SWORD library for the web:
+```commandline
+git clone https://github.com/kovzol/crosswire-sword-mirror
+cd crosswire-sword-mirror
+mkdir build
+cd build
+emcmake cmake -DSWORD_BUILD_UTILS=No -DSWORD_BUILD_EXAMPLES=No -DLIBSWORD_LIBRARY_TYPE=Static ..
+make sword_static
+make install
+cd ../..
+```
+Then, you need to cross-compile bibref for the web:
+```commandline
+mkdir build-wasm
+cd build-wasm
+emcmake cmake .. -DBIBREF_ADDBOOKS_CACHE_FOLDER=../bibref-addbooks-cache
+yes | make
+make install
+```
+Now you will have all files that needed for the HTML version in the folder `html-output`.
+
+#### Windows and macOS versions
 
 The documentation is in progress. Please have a look on the corresponding [GitHub action](https://github.com/kovzol/bibref/blob/master/.github/workflows/build.yml).
 
