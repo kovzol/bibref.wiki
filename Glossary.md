@@ -28,7 +28,14 @@ Defining fragments may require laborous work and good knowledge of the Greek tex
 
 ## headline
 
-Headlines are Bible passages that appear in quotations or allusions as continuous texts in the manuscripts. They are usually the unions of [fragments](Glossary#fragment) that are extended to be continuous, if there are multiple fragments present in a longer passage. Headlines are usually parts of verses, or a full verse, or multiple verses consecutively, or continuous parts of consecutive verses.
+Headlines are either Old or New Testament passages that are parts of quotations or allusions as continuous texts in the manuscripts. They are usually the unions of Old or New Testaments [fragments](Glossary#fragment) that are extended to be continuous, if there are multiple fragments present in a longer passage. Headlines are usually parts of verses, or a full verse, or multiple verses consecutively, or continuous parts of consecutive verses.
 
 Usually, a New Testament headline quotes or alluses to one Old Testament headline, or, in some rare cases, to two Old Testament headlines. If there are multiple Old Testament headlines appearing for one New Testament headline, it is called a mosaic quotation or allusion.
 
+## quotation
+
+A quotation is a New Testament passage (a [headline](Glossary#headline)) that quotes one or more Old Testament passages (headlines). It is assumed that there is an introductory text (which is not part of the the headline) which explicitly declares that the passage is a quotation and/or there is an author who is eventually named.
+
+Sometimes it is difficult to decide if a passage is a quotation or rather an allusion. Allusions in the New Testament indirectly point to Old Testament passages, and it is often a subjective decision if it is rather a quotation or an allusion.
+
+The bibref program does not have an internal decision algorithm to judge any of the cases. Instead, it just supports the decision of the researcher by listing, analyzing and visualizing a possible quotation.
