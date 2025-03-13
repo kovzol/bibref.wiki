@@ -52,3 +52,103 @@ to start the program with a user friendly command line interface (with colors). 
 #### Web version, Windows and macOS versions
 
 The documentation is in progress. Please have a look on the corresponding [GitHub action](https://github.com/kovzol/bibref/blob/master/.github/workflows/build.yml).
+
+## BRST language
+
+Statements are defined by using the following grammar (given in a simplified format, for the full version, see the source code), written in [GNU Bison](https://en.wikipedia.org/wiki/GNU_Bison):
+
+```
+brst_stmt
+    : STATEMENT opt_identifier CONNECTS nt_passage WITH ot_passages BASED ON stmt_basis opt_period;
+
+stmt_basis
+    : introductions | introductions MOREOVER fragments | fragments | NO EVIDENCE;
+
+opt_identifier
+    : | NAME | AZLITERAL;
+
+nt_passage
+    : nt_edition nt_book passage;
+
+nt_edition
+    : SBLGNT | STATRESGNT ;
+
+nt_book
+    : MATTHEW | MARK | LUKE | JOHN | ACTS | ROMANS | I_CORINTHIANS | II_CORINTHIANS |
+        GALATIANS | EPHESIANS | PHILIPPIANS | COLOSSIANS | I_THESSALONIANS | II_THESSALONIANS |
+        I_TIMOTHY | II_TIMOTHY | TITUS | PHILEMON | HEBREWS | JAMES | I_PETER | II_PETER |
+        I_JOHN | II_JOHN | III_JOHN | JUDE | REVELATION_OF_JOHN ;
+
+ot_passages
+    : ot_passage | ot_passage AND ot_passages;
+
+ot_passage
+    : ot_edition ot_book passage;
+
+ot_edition
+    : LXX;
+
+ot_book
+    : GENESIS | EXODUS | LEVITICUS | NUMBERS | DEUTERONOMY | JOSHUA | JUDGES | RUTH |
+        I_SAMUEL | II_SAMUEL | I_KINGS | II_KINGS | I_CHRONICLES | II_CHRONICLES |
+        EZRA | NEHEMIAH | ESTHER | JOB | PSALMS | PROVERBS | ECCLESIASTES |
+        SONG_OF_SOLOMON | ISAIAH | JEREMIAH | LAMENTATIONS | EZEKIEL | DANIEL | HOSEA |
+        JOEL | AMOS | OBADIAH | JONAH | MICAH | NAHUM | HABAKKUK | ZEPHANIAH |
+        HAGGAI | ZECHARIAH | MALACHI;
+
+passage
+    : verse opt_raw_position;
+
+verse
+    : VERSE
+        | VERSE VERSE
+        | VERSESTART VERSE
+        | VERSESTART VERSEEND
+        | VERSE VERSEEND
+        ;
+
+opt_raw_position
+    : | RAWPOSITION;
+
+introductions
+    : introduction | introduction AND introductions;
+
+introduction
+    : INTRODUCTION passage A_Z FORM AZLITERAL opt_introduction_explanations;
+
+opt_introduction_explanations
+    : | opt_that introduction_explanations;
+
+opt_that
+    : | THAT;
+
+introduction_explanations
+    : introduction_explanation | introduction_explanation ALSO introduction_explanations;
+
+introduction_explanation
+    : DECLARES A QUOTATION WITH STRING
+        | IDENTIFIES THE SOURCE WITH STRING;
+
+fragments
+    : fragments_description
+        PROVIDING AN OVERALL COVER OF APPROXNUM;
+
+fragments_description
+    : fragment | fragment AND fragments_description;
+
+fragment
+    : FRAGMENT passage A_Z FORM AZLITERAL
+        MATCHES ot_passage A_Z FORM AZLITERAL opt_unique
+        difference_description;
+
+difference_description
+    : VERBATIM | DIFFERING BY APPROXNUM;
+
+opt_unique
+    : | UNIQUE IN OLD TESTAMENT;
+
+opt_period
+    : | PERIOD;
+```
+
+Currently, only canonical books of the Bible are supported in the language.
