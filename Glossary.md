@@ -22,7 +22,7 @@ A pair of fragments are two passages, one from the Old Testament, and one from t
 
 In other words, a pair of fragments are the two "legs" of a quoted text or an allusion, one leg from the Old Testament (which is quoted or allused) and one from the New Testament (which refers to the Old Testament text).
 
-In ideal cases, a pair of fragments are identical and long, mostly verbatim, or there are just minor differences. In such cases the pair of fragments designate the Old Testament headline and the New Testament [headline](Glossary#headline) alone. Otherwise, if some concepts are not used in the longer text that is considered a complete sentence or a whole unit in any of the legs, or the pair of texts substantially difer in the two testaments, then it may be useful to split that longer text (which is the headline) into smaller fragments.
+In ideal cases, a pair of fragments are identical and equal long, mostly verbatim, or there are just minor differences. In such cases the pair of fragments designate the Old Testament headline and the New Testament [headline](Glossary#headline) alone. Otherwise, if some concepts are not used in the longer text that is considered a complete sentence or a whole unit in any of the legs, or the pair of texts substantially difer in the two testaments, then it may be useful to split that longer text (which is the headline) into smaller fragments.
 
 Defining fragments may require laborous work and good knowledge of the Greek text and language. Automation of identifying fragments may be supported with tokenization.
 
