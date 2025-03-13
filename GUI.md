@@ -40,6 +40,15 @@ The main menu consists of several menus.
 ### Passage menu
 
 * **Lookup...**: Search for a verse in a book in the given Bible edition. See also [lookup](Commands#lookup).
-* **Lookup 1...**: Search for a verse in a book in the given Bible edition and put it in clipboard 1. See also [lookup](Commands#lookupN).
-* **Lookup 2...**: Search for a verse in a book in the given Bible edition and put it in clipboard 2. See also [lookup](Commands#lookupN).
-* **Tokens...*: Search for a tokenized verse in a book in the given Bible edition. See also [lookup](Commands#tokens).
+* **Lookup 1...**: Search for a verse in a book in the given Bible edition and put it in clipboard 1. See also [lookupN](Commands#lookupN).
+* **Lookup 2...**: Search for a verse in a book in the given Bible edition and put it in clipboard 2. See also [lookupN](Commands#lookupN).
+* **Tokens...*: Search for a tokenized verse in a book in the given Bible edition. See also [tokens](Commands#tokens).
+
+### Quotation menu
+
+* **Min. unique 1...**: Search for minimal unique passages in clipboard 1 in a Bible edition. See also [minunique1](Commands#minunique1).
+* **Extend...**: Extend the passage to the longest possible quotation from another Bible edition. See also [extend](Commands#extend).
+* **Get refs...**: Search for references on a passage in another Bible edition. See also [getrefs](Commands#getrefs).
+* **Statement...**: Start the [Statement Editor](GUI#The-Statement-Editor) in another window.
+
+## The Statement Editor
