@@ -27,3 +27,20 @@ As general rules:
 * A summary of coverage of the NT headline is shown at the end of the statement.
 * Introductory passages and fragments are shown in [a-z notation](Glossary#a-z-format).
 * Declaration of a passage that it is a quotation or identification of an author are shown in Greek, put between apostrophes or quotation marks.
+
+## Purpose
+
+Statements collect evidences on correspondences between passages of the Old and New Testament. They can show that the two Testaments have indeed correlation in a verifiable way. This can be done manually or in a machine-driven way.
+
+No statement can give a mathematically correct "proof" on such ideas that the New Testament was inspired by God, or the authors of the New Testament had a deep understanding of the Old Testament, or if they knew many parts of it by heart. However, there is a good chance that it is like that, because the correspondences do not seem to be just random matches. Scientific analysis can only give such suggestions, but this is no evidence in a strict scientific sense.
+
+Statements do not even claim that a New Testament author willingly quoted the Old Testament. In some cases, it is very difficult to decide that a passage is indeed a quotation or just an allusion. Researchers should make such decisions by analyzing the text with other methods than computer based string matching.
+
+## Machine analysis
+
+bibref has built-in algorithms to analyze the given statement:
+
+* The GUI versions provide syntax highlighting in the Statement Editor:
+  <img width="898" alt="statement-editor" src="https://github.com/user-attachments/assets/1e02dc9f-f3e6-49f8-ba54-b8c502d400ad" />
+* All versions give a line-by-line analysis by checking the consistency of the statement:
+  <img width="735" alt="analyze" src="https://github.com/user-attachments/assets/46ddf699-65cd-4edc-8924-7ddc50a3a635" />
