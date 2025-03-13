@@ -16,14 +16,19 @@ a|b|c|d|e|f|g|h|i|j|k|l|m|n|o|p|q|r|s|t|u|v|w|x|y|z
 
 Punctuation and spaces are not present in old manuscripts, and also diacritics missing. These extra pieces of information are simply omitted in the program.
 
-## headline
-
-Headlines are Bible passages that appear in quotations or allusions as continuous texts in the manuscripts. They are usually unions of [fragments](Glossary#fragment) if there are multiple fragments present in a longer passage. Headlines can be parts of the Old Testament or the New Testament. They are usually parts of verses, or a full verse, or multiple verses consecutively, or continuous parts of consecutive verses.
-
-Usually, a New Testament headline quotes are alluses to one or more Old Testament headlines. If there are multiple Old Testament headlines appearing for one New Testament headline, it is called a mosaic quotation (or allusion).
-
 ## fragment
 
-Fragments are usually short Bible passages that are present in the New Testament and either verbatim or almost verbatim copies of an Old Testament passage. Also, their counterparts in the Old Testament are called fragments.
+A pair of fragments are two passages, one from the Old Testament, and one from the New Testament, with identical or almost identical meanings, but maybe having different textual formulation. Such a pair may be connected via a [statement description](Statements). That is, both fragments are usually short Bible passages that are either verbatim or almost verbatim copies of each other.
 
-In ideal case, one fragment fills the whole headline, but if some words are not used in the headline, or the text is not completely same in the two testaments, then it may be useful to split the headline into fragments.
+In other words, a pair of fragments are the two "legs" of a quoted text or an allusion, one leg from the Old Testament (which is quoted or allused) and one from the New Testament (which refers to the Old Testament text).
+
+In ideal cases, a pair of fragments are identical and long, mostly verbatim, or there are just minor differences. In such cases the pair of fragments designate the Old Testament headline and the New Testament [headline](Glossary#headline) alone. Otherwise, if some concepts are not used in the longer text that is considered a complete sentence or a whole unit in any of the legs, or the pair of texts substantially difer in the two testaments, then it may be useful to split that longer text (which is the headline) into smaller fragments.
+
+Defining fragments may require laborous work and good knowledge of the Greek text and language. Automation of identifying fragments may be supported with tokenization.
+
+## headline
+
+Headlines are Bible passages that appear in quotations or allusions as continuous texts in the manuscripts. They are usually the unions of [fragments](Glossary#fragment) that are extended to be continuous, if there are multiple fragments present in a longer passage. Headlines are usually parts of verses, or a full verse, or multiple verses consecutively, or continuous parts of consecutive verses.
+
+Usually, a New Testament headline quotes or alluses to one Old Testament headline, or, in some rare cases, to two Old Testament headlines. If there are multiple Old Testament headlines appearing for one New Testament headline, it is called a mosaic quotation or allusion.
+
