@@ -116,3 +116,7 @@ The status row shows the current row and column position of the cursor (Row and 
   ![image](https://github.com/user-attachments/assets/a2f4d3da-f33c-4393-b7be-98c80da60411)
 
   The view shows the information in columns. When a message is hovered with the mouse, a detailed description will be shown. When clicking on the `>` button, the cursor will be moved to the corresponding character in the Statement Editor and the full row before it will be selected.
+
+### Help menu
+
+* **Blog entry**: Show some help on a new page in the default web browser.
