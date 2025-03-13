@@ -19,7 +19,7 @@ As general rules:
 
 * Each statement can have an optional identifier (here `Matthew-15,4+23`).
 * Statements connect passages from named Bible editions, here StatResGNT and LXX. The names correspond to SWORD modules that are considered standard, scientifically checked compilations of the manuscripts.
-* The New Testament passage is defined with `Matthew 15:4+23 15:4-41` and the exact positions of the letters (and optionally, the length of the passage) are given. This is called the **NT headline**.
+* The New Testament passage is defined with `Matthew 15:4+23 15:4-41` and the exact positions of the letters (and optionally, the length of the passage) are given. This is called the **NT [headline](Glossary#headline)**.
 * The Old Testament passage (here `Exodus 20:12 20:12-81`) or passages (if there are more) are listed below the New Testament passage. This is called the **OT headline** (or headlines).
 * The New Testament passage is usually introduced with some text that precedes the NT headline in most cases.
 * The introduction (or introductions, if there are multiple parts) may declare that the NT headline is a quotation and/or it may point to the source or the author of the OT headline.
