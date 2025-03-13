@@ -30,3 +30,16 @@ The main menu consists of several menus.
 
 * **Text 1...**: Put a Greek text in clipboard 1. See also [textN](Commands#textN).
 * **Text 2...**: Put a Greek text in clipboard 2. See also [textN](Commands#textN).
+* **Latin text 1...**: Put a Latin text in clipboard 1. See also [latintextN](Commands#latintextN).
+* **Latin text 2...**: Put a Latin text in clipboard 2. See also [latintextN](Commands#latintextN).
+* **Find 1...**: Search for the text given in clipboard 1 in a Bible edition. See also [findN](Commands#findN).
+* **Find 2...**: Search for the text given in clipboard 2 in a Bible edition. See also [findN](Commands#findN).
+* **Search...**: Search for a set of tokens on a maximal length in a Bible edition. See also [search](Commands#search).
+* **Preferences...**: Set application preferences like the font size used in the application, or debug mode.
+
+### Passage menu
+
+* **Lookup...**: Search for a verse in a book in the given Bible edition. See also [lookup](Commands#lookup).
+* **Lookup 1...**: Search for a verse in a book in the given Bible edition and put it in clipboard 1. See also [lookup](Commands#lookupN).
+* **Lookup 2...**: Search for a verse in a book in the given Bible edition and put it in clipboard 2. See also [lookup](Commands#lookupN).
+* **Tokens...*: Search for a tokenized verse in a book in the given Bible edition. See also [lookup](Commands#tokens).
