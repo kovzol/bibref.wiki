@@ -158,14 +158,14 @@ In the GUI versions, this setting cannot be changed, because the number of resul
 ### compare12
 Syntax: `compare12`
 
-Compare the two clipboards with a 2-long substring-fingerprint (2-shingles) check, best match is reached at 1/(length1+length2). For more information, see Leskovec, Rajamaran, Ullman: Mining of massive datasets, Cambridge Univ. Press, 2014.
+Compare the two clipboards with a 2-long substring-fingerprint (2-shingles) check, best match is reached at 1/(length1+length2). For more information, see [Leskovec, Rajamaran, Ullman: Mining of massive datasets, Cambridge Univ. Press, 2014](http://www.mmds.org/).
 
 This command does not require any parameters. Its only possible usage is `compare12`. Example: We assume that clipboard 1 contains **abc** and clipboard2 contains **abcd**. Now `compare12` returns 28.57% for the difference.
 
 ### jaccard12
 Syntax: `jaccard12`
 
-Compare the two clipboards the same way how `compare12` does but use the "Jaccard similarity for bags" algorithm, best match is reached at 0. For more information, see Leskovec, Rajamaran, Ullman: Mining of massive datasets, Cambridge Univ. Press, 2014, p. 77, footnote 2. We redefine the union of bags, then, we compute the Jaccard distance.
+Compare the two clipboards the same way how `compare12` does but use the "Jaccard similarity for bags" algorithm, best match is reached at 0. For more information, see [Leskovec, Rajamaran, Ullman: Mining of massive datasets, Cambridge Univ. Press, 2014](http://www.mmds.org/), p. 77, footnote 2. We redefine the union of bags, then, we compute the Jaccard distance.
 
 This command does not require any parameters. Its only possible usage is `jaccard12`. Example: We assume that clipboard 1 contains **abc** and clipboard2 contains **abcd**. Now `jaccard12` returns 33.33% for the difference.
 
