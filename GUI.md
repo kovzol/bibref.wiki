@@ -30,8 +30,8 @@ The main menu consists of several menus.
 
 * **Text 1...**: Put a Greek text in clipboard 1. See also [textN](Commands#textN).
 * **Text 2...**: Put a Greek text in clipboard 2. See also [textN](Commands#textN).
-* **Latin text 1...**: Put a Latin text in clipboard 1. See also [latintextN](Commands#latintextN).
-* **Latin text 2...**: Put a Latin text in clipboard 2. See also [latintextN](Commands#latintextN).
+* **Latin text 1...**: Put a [Latin text](Glossary#a-z-format) in clipboard 1. See also [latintextN](Commands#latintextN).
+* **Latin text 2...**: Put a [Latin text](Glossary#a-z-format) in clipboard 2. See also [latintextN](Commands#latintextN).
 * **Find 1...**: Search for the text given in clipboard 1 in a Bible edition. See also [findN](Commands#findN).
 * **Find 2...**: Search for the text given in clipboard 2 in a Bible edition. See also [findN](Commands#findN).
 * **Search...**: Search for a set of tokens on a maximal length in a Bible edition. See also [search](Commands#search).
@@ -50,5 +50,20 @@ The main menu consists of several menus.
 * **Extend...**: Extend the passage to the longest possible quotation from another Bible edition. See also [extend](Commands#extend).
 * **Get refs...**: Search for references on a passage in another Bible edition. See also [getrefs](Commands#getrefs).
 * **Statement...**: Start the [Statement Editor](GUI#The-Statement-Editor) in another window.
+
+### Raw menu
+
+* **Raw...**: Show the [a-z transcription](Glossary#a-z-format) of a positioned text in a given book. See also [raw](Commands#raw).
+* **Raw 1...**: Put the [a-z transcription](Glossary#a-z-format) of a positioned text in a given book in clipboard 1. See also [rawN](Commands#rawN).
+* **Raw 2...**: Put the [a-z transcription](Glossary#a-z-format) of a positioned text in a given book in clipboard 2. See also [rawN](Commands#rawN).
+
+### Help menu
+
+* **About bibref...**: Show a short description of the program. On Linux and Windows, the version number of the GUI is also shown.
+* **Quick tutorial...**: Show the [Quick tutorial](Quick-tutorial).
+* **Show available Bibles...**: Give a list of the Bible modules that are currently available via the SWORD library. All of these modules can be queried via the [lookup](Commands#lookup) command, but only a few (namely: LXX, SBLGNT and StatResGNT) can be searched via the rest of the commands.
+* **Start bibref in a web terminal...**: Open the default web browser and navigate to an online version of bibref. Note that this may take a couple of seconds, depending on your browser and your operating system.
+* **About SWORD...**: Show the version of the SWORD library being used by bibref.
+* **About Qt...**: Show the version of the Qt framework being used by bibref.
 
 ## The Statement Editor
