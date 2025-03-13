@@ -49,7 +49,7 @@ The main menu consists of several menus.
 ### Quotation menu
 
 * **Min. unique 1...**: Search for minimal unique passages in clipboard 1 in a Bible edition. See also [minunique1](Commands#minunique1).
-* **Extend...**: Extend the passage to the longest possible quotation from another Bible edition. See also [extend](Commands#extend).
+* **Extend...**: Extend the passage to the longest possible [quotation](Glossary#quotation) from another Bible edition. See also [extend](Commands#extend).
 * **Get refs...**: Search for references on a passage in another Bible edition. See also [getrefs](Commands#getrefs).
 * **Statement...**: Start the [Statement Editor](GUI#The-Statement-Editor) in another window.
 
