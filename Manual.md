@@ -1,14 +1,32 @@
-## Background
+## Basic concepts
 
-The bibref project has been started in 2020 declaring reproducible research as its highest priority. Therefore, freely available Bible texts, free databases and open source tools were considered as the main parts of the project, at the very beginning. An earlier tool, [lxx](https://github.com/kovzol/lxx) has existed already since 2018, based on a different algorithm.
+### Scientific research
 
-Reproducibility meant that a command line driven approach is a requirement. Hence, bibref is mainly a command based tool. Its first versions were available only via a command line interface. The newest version provides a graphical user interface (GUI), but the command based concept is still important.
+Studying the Bible is not just a hobby. It comes not only from a personal motivation. It has a great significance at a global level, namely: Is it indeed God's word, or is the Bible just a good read but not a must read, written by the Almighty?
+
+Such questions can, of course, be answered at a personal level. But there is more behind that. We have good resources to identify the original version of the New Testament quite closely, and there are promising research projects that are near discovering the sources of the Greek translation of the Old Testament. Good approximations for both texts are available in electronic forms, and such, they are quite ready to be studied not just by mortal human beings in imperfect ways, but by computer algorithms mechanically.
+
+Yes, human beings are imperfect, and they tend to be biased for God's word (and also, against it, of course). But, if some questions can be decided mechanically, why not use computers to help us being unbiased and to make scientific statements and decisions?
+
+In fact, certain decisions still require humans. But such questions like "Does Paul quote the Old Testament letter by letter?" or "Which books of the Old Testament play the most important role in the quotations?", could be clearly well-supported by computers. The bibref project aims at answering such questions, and tries to be as neutral as possible in such ones like "Is this a quotation or rather an allusion?"
+
+### Reproducibility of an open research
+
+The bibref project has been started in 2020 declaring reproducible research as its highest priority. Therefore, freely available Bible texts, free databases and open source tools were considered as the main ingredients of the project, at the very beginning. An earlier tool, [lxx](https://github.com/kovzol/lxx), however, has existed already since 2018, based on some simpler, different algorithmical concepts. Finally, bibref has been a new project which used the same SWORD library with C++ bindings: it helped the software tool be efficient and fast. Both the GNU C++ project and SWORD were good examples of open source collaboration of open minded developers, and they seemed to be a good basis for a long term project.
+
+### Command driven approach
+
+Reproducibility also meant that a command driven approach is a requirement. Hence, bibref is mainly a command based tool. Its first versions were available only via a command line interface. The newest version provides a graphical user interface (GUI), but the command based concept is still important.
 
 * The available [Commands](Commands) are listed on a dedicated page.
 
+### Visualization
+
 Visualization of research results is a second priority of the program. To obtain useful graphs and other data, it is possible to use the GUI or the command line interface as well.
 
-## Graphical user interface
+## User interfaces
+
+### Graphical user interface
 
 ![A bibref version based on the Qt graphical framework](https://github.com/kovzol/bibref/raw/master/bibref-qt.png)
 
@@ -16,7 +34,7 @@ Most users may be interested in the graphical user interface (GUI) which is avai
 
 * Read more on the [GUI](GUI).
 
-## Terminal based user interface
+### Terminal based user interface
 
 ![A bibref version based on jquery.terminal](https://github.com/kovzol/bibref/raw/master/jt-demo.png)
 
