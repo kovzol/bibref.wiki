@@ -1,3 +1,5 @@
+These pieces of information are collected for programmers and researchers.
+
 ## Indexing the Bible editions
 
 After using the `addbooks` command for the first time (it takes a couple of seconds), a folder named `bibref-addbooks-cache` will be created in the current working directory to speed up the next startup of this command. In some versions of bibref, this process has been done in advance, for example, on Windows and on Mac.
@@ -18,9 +20,13 @@ In the three folders there are files with extensions `.book`, `.tokens` and `.ve
 * `token-start` is the position of the first token of the verse in the `.tokens` file (started with 0)
 * `token-end` is the position of the last token of the verse in the `.tokens` file
 
+Also, a file `version` is present that contains the bibref version the cache was created with, and the module version of the Bible edition.
+
 ## Building bibref
 
 ![build](https://github.com/kovzol/bibref/workflows/build/badge.svg)
+
+This part of the documentation is in progress. Please have a look on the corresponding [GitHub action](https://github.com/kovzol/bibref/blob/master/.github/workflows/build.yml).
 
 ### GUI version
 
@@ -83,9 +89,73 @@ make install
 ```
 Now you will have all files that needed for the HTML version in the folder `html-output`.
 
-#### Windows and macOS versions
+#### Windows version
 
-The documentation is in progress. Please have a look on the corresponding [GitHub action](https://github.com/kovzol/bibref/blob/master/.github/workflows/build.yml).
+bibref can be compiled with the [MSYS2 framework](https://www.msys2.org/), in the [MINGW64 environment](https://www.msys2.org/docs/environments/). One needs to install a few dependencies by using the command
+```commandline
+pacman -Sy base-devel mingw-w64-x86_64-gcc mingw-w64-x86_64-make  mingw-w64-x86_64-cmake mingw-w64-x86_64-pkgconf \
+ mingw-w64-x86_64-boost mingw-w64-x86_64-clang mingw-w64-x86_64-qt6-base mingw-w64-x86_64-qt6-tools \
+ mingw-w64-x86_64-qt6-translations mingw-w64-x86_64-qt6-svg mingw-w64-x86_64-readline mingw-w64-x86_64-zlib \
+ mingw-w64-x86_64-graphviz
+```
+Get the source of bibref by issuing: `git clone https://github.com/kovzol/bibref.git`.
+Now, these are the commands to build the SWORD library:
+```commandline
+wget https://www.crosswire.org/ftpmirror/pub/sword/source/v1.9/sword-1.9.0.tar.gz
+mkdir orig
+cd orig
+tar xzf ../sword-1.9.0.tar.gz || true
+patch -i ../sword-patch-mingw64.diff -p1
+cp ../FindRegex.cmake sword-1.9.0/cmake # avoid use /usr/include on Wine/MSYS2
+sed -i 's/2.6.0/3.5.0/' sword-1.9.0/CMakeLists.txt # eliminate some warnings and force newer cmake settings
+cd sword-1.9.0
+mkdir build
+cd build
+# Install SWORD in /mingw64 (which is usually C:/msys64/mingw64 on normal installations):
+CC=clang CXX=clang++ cmake -DCMAKE_INSTALL_PREFIX=/mingw64 -DSWORD_LINK_LIBRARIES="-lcurl" -G "MinGW Makefiles" ..
+mingw32-make install
+cd ../../..
+```
+Finally, to build bibref, you need to enter the following commands:
+```commandline
+mkdir build
+cd build
+CC=clang CXX=clang++ cmake -G "MinGW Makefiles" ..
+mingw32-make install || true
+```
+To run bibref, you should type `./bibref`.
+
+The Windows version comes with no [readline](https://tiswww.case.edu/php/chet/readline/rltop.html) support.
+
+#### macOS
+
+At the beginning, get the source of bibref by issuing: `git clone https://github.com/kovzol/bibref.git`.
+
+As next, you will need the [Homebrew subsystem](https://brew.sh/) to install some prerequisites. The prerequisites can then be installed by entering `brew install cmake boost bison m4`.
+
+The Homebrew version of the bison and m4 programs must be available in the user's path before the default versions on macOS, so enter:
+```commandline
+export PATH="$(brew --prefix bison)/bin:$PATH"
+export PATH="$(brew --prefix m4)/bin:$PATH"
+```
+To build the SWORD library, you need the following:
+```commandline
+curl -O https://www.crosswire.org/ftpmirror/pub/sword/source/v1.9/sword-1.9.0.tar.gz
+tar xzf sword-1.9.0.tar.gz
+cd sword-1.9.0
+./configure
+make
+sudo make install
+cd ..
+```
+To build bibref, type:
+```commandline
+mkdir build
+cd build
+cmake ..
+sudo make install
+```
+To run bibref, enter `./bibref`.
 
 ## BRST language
 
