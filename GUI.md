@@ -56,8 +56,8 @@ The main menu consists of several menus.
 ### Raw menu
 
 * **Raw...**: Show the [a-z transcription](Glossary#a-z-format) of a positioned text in a given book. See also [raw](Commands#raw).
-* **Raw 1...**: Put the [a-z transcription](Glossary#a-z-format) of a positioned text in a given book in clipboard 1. See also [rawN](Commands#rawN).
-* **Raw 2...**: Put the [a-z transcription](Glossary#a-z-format) of a positioned text in a given book in clipboard 2. See also [rawN](Commands#rawN).
+* **Raw 1...**: Put the a-z transcription of a positioned text in a given book in clipboard 1. See also [rawN](Commands#rawN).
+* **Raw 2...**: Put the a-z transcription of a positioned text in a given book in clipboard 2. See also [rawN](Commands#rawN).
 
 ### Help menu
 
