@@ -151,7 +151,9 @@ The `getrefs` command requires to have the books already loaded via the `addbook
 ### maxresults
 Syntax: `maxresults` *number*
 
-Set the maximal amount of results to be shown to *number*. To avoid getting an extremely high number of results on search-related commands, by default this is limited to 100. Example: `maxresults 5`.
+Set the maximal amount of results to be shown to *number*. To avoid getting an extremely high number of results on search-related commands, by default this is limited to 100 in the terminal based versions. Example usage: `maxresults 5`.
+
+In the GUI versions, this setting cannot be changed, because the number of results is not limited at all.
 
 ### compare12
 Syntax: `compare12`
@@ -178,6 +180,8 @@ Set some outputs to be shown also as an SQL query if *switch* is `on`. This comm
 Syntax: `colors` *switch*
 
 Show some outputs colored if *switch* is `on`. This command is supported only in the command line version. Usually, error messages are printed in red, Old Testament passages in yellow and New Testament passages in cyan, if the option is set to `on`. Examples: `colors on` or `colors off`.
+
+In the GUI versions, outputs are always colored.
 
 ### statement
 Syntax: `statement` *text*
