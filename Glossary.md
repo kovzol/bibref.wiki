@@ -18,6 +18,12 @@ Punctuation and spaces are not present in old manuscripts, and also diacritics m
 
 ## headline
 
-Headlines are Bible passages that appear in quotations or allusions as continuous texts in the manuscripts. Headlines can be parts of the Old Testament or the New Testament. They are usually parts of verses, or a full verse, or multiple verses consecutively, or continuous parts of consecutive verses.
+Headlines are Bible passages that appear in quotations or allusions as continuous texts in the manuscripts. They are usually unions of [fragments](Glossary#fragment) if there are multiple fragments present in a longer passage. Headlines can be parts of the Old Testament or the New Testament. They are usually parts of verses, or a full verse, or multiple verses consecutively, or continuous parts of consecutive verses.
 
-Usually, a New Testament headline quotes are alluses to one or more Old Testament headlines. If there are multiple Old Testament headlines appearing for one New Testament headline, it is called a mosaic quotation or allusion.
+Usually, a New Testament headline quotes are alluses to one or more Old Testament headlines. If there are multiple Old Testament headlines appearing for one New Testament headline, it is called a mosaic quotation (or allusion).
+
+## fragment
+
+Fragments are usually short Bible passages that are present in the New Testament and either verbatim or almost verbatim copies of an Old Testament passage. Also, their counterparts in the Old Testament are called fragments.
+
+In ideal case, one fragment fills the whole headline, but if some words are not used in the headline, or the text is not completely same in the two testaments, then it may be useful to split the headline into fragments.
