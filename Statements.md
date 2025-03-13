@@ -42,6 +42,8 @@ bibref has built-in algorithms to analyze the given statement:
 
 * The GUI versions provide syntax highlighting in the Statement Editor:
   <img width="898" alt="statement-editor" src="https://github.com/user-attachments/assets/1e02dc9f-f3e6-49f8-ba54-b8c502d400ad" />
+
+  For programmers, there are [syntax highlighting configuration files](Technical-details#Syntax-highlighting) provided for the [highlight tool](http://andre-simon.de/doku/highlight/en/highlight.php) and for [Midnight Commander](https://midnight-commander.org/).
 * All versions give a line-by-line analysis by checking the consistency of the statement. In the GUI version:
   <img width="735" alt="analyze" src="https://github.com/user-attachments/assets/46ddf699-65cd-4edc-8924-7ddc50a3a635" />
 
