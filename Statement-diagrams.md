@@ -2,7 +2,7 @@ bibref can visualize correspondences between Old Testament and New Testament pas
 
 ## Example 1
 
-For example, the following [statement](Statements) connects the Gospel of Matthew and two Old Testament books, II Samuel and Micah:
+The following [statement](Statements) connects the Gospel of Matthew and two Old Testament books, II Samuel and Micah:
 ```
 Statement Matthew-2,6 connects
  StatResGNT Matthew 2:6 (2612-2726, length 115) with
@@ -38,6 +38,39 @@ By using this example, here is an explanation of the figure:
   - The first two fragments are connecting the first two green boxes `12` and `38` from the first row, with the green boxes `12` and `34` from the second row. The yellow text colors in the second row indicate that the fragments in Micah are unique in the Old Testament. The first fragments are identical, but the second fragments differ by 38% (shown in red). Since the second fragments differ such significantly, a rather light green color is used for the box `38`.
   - The second two fragments in the first row (`18` and `9`) are connected with the box `28` from II Samuel, they differ only by 7% (shown in red). The last fragment in Matthew is, however, quite similar to the last fragment in Micah, too, and this fact is shown as another connection but with an other difference percentage (38%, also in red).
 * White boxes (`24` and `14` from Matthew and `33` and `20` from Micah) are used for letters that do not seem to appear as connected texts. It is normal to have such texts since, quite usually, the author of a New Testament book adds explanations to the quoted text, or the quotation is applied or extended to some extent.
+
+## Example 2
+
+The following statement connects the Hebrew 2:13 and Isaiah 8:17:
+
+```
+Statement Hebrews-2,13+11 connects
+ StatResGNT Hebrews 2:13+11 2:13 (2405-2465, length 61) with
+ LXX Isaiah 8:17+67 8:18-78 (17111-17163, length 53) based on
+  introduction 2:13 2:13-64 (2394-2401, length 8) a-z form kaipalin that
+   declares a quotation with 'και παλιν' and
+  introduction 2:13+31 2:13-33 (2425-2432, length 8) a-z form kaipalin that
+   declares a quotation with 'και παλιν' moreover
+  fragment 2:13+11 2:13-41 (2405-2424, length 20) a-z form esomaipepoiuvsepaytv
+   matches LXX Isaiah 8:17+67 8:17 (17111-17130, length 20) a-z form pepoiuvsesomaiepaytv
+    differing by 5.26% and
+  fragment 2:13+39 2:13 (2433-2465, length 33) a-z form idoyegvkaitapaidiaamoiedvkenoueos
+   matches LXX Isaiah 8:18 8:18-78 (17131-17163, length 33) a-z form idoyegvkaitapaidiaamoiedvkenoueos
+    unique in Old Testament
+    verbatim
+  providing an overall cover of 86.89%.
+```
+
+The visualized diagram looks like this picture:
+
+<img width="508" alt="image" src="https://github.com/user-attachments/assets/dcbd5d2a-cb5a-443f-8391-dc19ddc05979" />
+
+By using this example, here is an explanation of the figure:
+
+* There are two shorter texts that introduce the New Testament passage, the first one is before the headline, and the second one is inside the headline. The first blue box contains a gray `8` (because it is outside the headline) and the second one contains a black `8` (because it is inside).
+* The white box `3` means that the word "εγω" ("I") does not appear in LXX. The gray text means that this word does not appear in the headline.
+* The first pair of fragments consist of `20` letters (but the order of words are a bit different, hence the difference 5%, in red), shown with green boxes.
+* The second pair of fragments consist of `33` letters, they are identical letter-by-letter, and the text in the Old Testament is unique (yellow text).
 
 ## General considerations
 
