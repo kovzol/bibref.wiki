@@ -24,3 +24,9 @@ The main menu consists of several menus.
 ### File menu
 
 * **Add books**: In most cases, this is the first action to be taken in the program, to make it possible to work with most of the commands. See also [addbooks](Commands#addbooks).
+* **Quit**: Exit the application. See also [quit](Commands#quit).
+
+### Edit menu
+
+* **Text 1...**: Put a Greek text in clipboard 1. See also [textN](Commands#textN).
+* **Text 2...**: Put a Greek text in clipboard 2. See also [textN](Commands#textN).
