@@ -39,7 +39,7 @@ By using this example, here is an explanation of the figure:
   - The second two fragments in the first row (`18` and `9`) are connected with the box `28` from II Samuel, they differ only by 7% (shown in red). The last fragment in Matthew is, however, quite similar to the last fragment in Micah, too, and this fact is shown as another connection but with an other difference percentage (38%, also in red).
 * White boxes (`24` and `14` from Matthew and `33` and `20` from Micah) are used for letters that do not seem to appear as connected texts. It is normal to have such texts since, quite usually, the author of a New Testament book adds explanations to the quoted text, or the quotation is applied or extended to some extent.
 
-== General considerations
+## General considerations
 
 * The simpler a diagram, the clearer the correspondence between two passages.
 * If there is no introduction for a headline, it usually means that the headline is not a quotation but rather an allusion.
