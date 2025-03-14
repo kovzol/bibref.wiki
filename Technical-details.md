@@ -55,30 +55,30 @@ In some cases, bibref recommends minor improvements on the statement:
 
 If the statement has a semantical error, bibref shows one of the following errors:
 
-1 The length, given as the second parameter in parenthesis, describes a different quantity than the first parameter (which is an interval). Auto-resolution will change the length according to the interval length.
-2 The Bible passage and the raw position (given in parenthesis) are controversial, they do not define the same text. Auto-resolution will fix the raw position to match the passage.
-3 The Bible passage and the raw position (given in parenthesis) do not define the same text, since the Bible passage is defined incorrectly.
-4 There is an Old Testament book given among the fragments that was not introduced in the headline.
-5 The Bible passage defined in the introduction does not match to the a-z form defined later, they differ.
-6 A textual expression was mentioned in the explanation of an introductory text, but it cannot be found in the introduction.
-7 The Bible passage defined in the New Testament fragment does not match to the a-z form defined later, they differ.
-8 The Bible passage defined in the Old Testament fragment does not match to the a-z form defined later, they differ.
-9 The Jaccard difference given between two fragments is given incorrectly. Auto-resolution will change the number to the correct value.
-10 It is stated that the Old Testament passage is unique, but in reality it is not.
-11 Percentual rate of coverage of the New Testament passage was computed incorrectly. Auto-resolution will change the number to the correct value.
-12 It is not allowed to define passages that overlap. Here, an introductory passage from the New Testament overlaps a fragment interval.
-13 It is not allowed to define passages that overlap. Here, two introductory passages from the New Testament overlap each other.
-14 The New Testament headline passage must cover all non-introductory fragments.
-15 The Old Testament headline passage must contain at least one fragment from the specified book.
-16 The Old Testament headline passage must cover all non-introductory fragments.
-17 It is not allowed to define passages that overlap. Here, two passages from the Old Testament overlap each other.
-18 The Bible passage is defined incorrectly.
-19 The raw position (given in parenthesis) is defined incorrectly.
-20 The statement contains a non-identifiable character.
-21 The statement contains a string that is not closed with an apostrophe or a quotation mark.
-22 The statement cannot be fully parsed because it is syntactically incorrect.
+1. The length, given as the second parameter in parenthesis, describes a different quantity than the first parameter (which is an interval). Auto-resolution will change the length according to the interval length.
+2. The Bible passage and the raw position (given in parenthesis) are controversial, they do not define the same text. Auto-resolution will fix the raw position to match the passage.
+3. The Bible passage and the raw position (given in parenthesis) do not define the same text, since the Bible passage is defined incorrectly.
+4. There is an Old Testament book given among the fragments that was not introduced in the headline.
+5. The Bible passage defined in the introduction does not match to the a-z form defined later, they differ.
+6. A textual expression was mentioned in the explanation of an introductory text, but it cannot be found in the introduction.
+7. The Bible passage defined in the New Testament fragment does not match to the a-z form defined later, they differ.
+8. The Bible passage defined in the Old Testament fragment does not match to the a-z form defined later, they differ.
+9. The Jaccard difference given between two fragments is given incorrectly. Auto-resolution will change the number to the correct value.
+10. It is stated that the Old Testament passage is unique, but in reality it is not.
+11. Percentual rate of coverage of the New Testament passage was computed incorrectly. Auto-resolution will change the number to the correct value.
+12. It is not allowed to define passages that overlap. Here, an introductory passage from the New Testament overlaps a fragment interval.
+13. It is not allowed to define passages that overlap. Here, two introductory passages from the New Testament overlap each other.
+14. The New Testament headline passage must cover all non-introductory fragments.
+15. The Old Testament headline passage must contain at least one fragment from the specified book.
+16. The Old Testament headline passage must cover all non-introductory fragments.
+17. It is not allowed to define passages that overlap. Here, two passages from the Old Testament overlap each other.
+18. The Bible passage is defined incorrectly.
+19. The raw position (given in parenthesis) is defined incorrectly.
+20. The statement contains a non-identifiable character.
+21. The statement contains a string that is not closed with an apostrophe or a quotation mark.
+22. The statement cannot be fully parsed because it is syntactically incorrect.
 
-These lists above is a copy of the content of the file [qt/descriptions.h](https://github.com/kovzol/bibref/blob/master/qt/descriptions.h). These explanatory texts are shown in the [GUI] version in the Analyze window as a tooltip for shorter messages that are displayed also in the terminal based versions with a short reference to the message number, beginning with an I (info), W (warning) or E (error).
+These lists above is a copy of the content of the file [qt/descriptions.h](https://github.com/kovzol/bibref/blob/master/qt/descriptions.h). These explanatory texts are shown in the [GUI](GUI) version in the Analyze window as a tooltip for shorter messages that are displayed also in the terminal based versions with a short reference to the message number, beginning with an I (info), W (warning) or E (error).
 
 ## Building bibref
 
