@@ -159,7 +159,7 @@ To run bibref, enter `./bibref`.
 
 ## BRST language
 
-Statements are defined by using the following grammar (given in a simplified format, for the full version, see the source code), written in [GNU Bison](https://en.wikipedia.org/wiki/GNU_Bison):
+Statements are defined by using the following grammar (given in a simplified format, for the full version, see the source code: [lexer](https://github.com/kovzol/bibref/blob/master/statements/pbrst.l), [parser](https://github.com/kovzol/bibref/blob/master/statements/pbrst.y)), written in [GNU Bison](https://en.wikipedia.org/wiki/GNU_Bison):
 
 ```
 brst_stmt
