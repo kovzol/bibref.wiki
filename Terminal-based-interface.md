@@ -27,3 +27,6 @@ LXX Psalms 116:1+46 116:1 = StatResGNT Romans 15:11+51 15:11 (length=17, pos1=13
 LXX Psalms 116:2+45 116:2 = StatResGNT I_Peter 1:25+8 1:25-39 (length=22, pos1=137316, pos2=2131)
 Finished
 ```
+For a detailed explanation we refer to the commands [lookup](Commands#lookup) and [getrefs](Commands#getrefs).
+
+The outputs (and also the inputs) can be copied to another program by selecting them with the mouse and using the usual way of the operating system to copy and paste them into a different window. The previous inputs, including earlier sessions of the program, can be retrieved by the `↑` key (also, the `↓` can be used to navigate in the input history). Similarly to other terminal based software, the shortcut `Ctrl-R` can search for a text in previous inputs. These features are provided by the [jquery.terminal](https://terminal.jcubic.pl/) library.
