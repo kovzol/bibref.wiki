@@ -53,6 +53,8 @@ Linux users may install the terminal based version here:
 
 Windows and macOS users need to [compile bibref](Technical-details#Building-bibref) on their own if they would like to use the terminal natively.
 
+* Read more on the [Terminal based interface](Terminal-based-interface).
+
 ## Authors and copyright
 
 See the [Authors](Authors) page.
