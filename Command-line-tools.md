@@ -14,6 +14,9 @@ git clone https://github.com/kovzol/bibref.git
 cd statements
 make
 ```
+
+### Usage
+
 A quick summary for the usage of the tool can be run by issuing `./pbrst-cli -h`. It gives the following output:
 ```
 pbrst-cli [options] [input.brst], a command line brst parser
@@ -33,7 +36,16 @@ The options have the following meaning:
 
 * `-d` adds verbosity to the analysis, including debug messages of the bison/flex parsing step.
 * `-c` colorizes some parts of the analysis.
-* `-g` omits all information given in the analysis, only the created GraphViz output is shown.
+* `-g` omits all information given in the analysis, only the created [GraphViz](https://graphviz.org) output is shown.
+* `-r` try to fix [raw positions](Command#raw) of [headlines](Glossary#headline), introductory texts or [fragments](Glossary#fragment).
 
+  In bibref, Bible passages are given with verses and raw positions. Raw positions are confirmed by lengths (but this is optional). If the lengths do not match the raw positions, then raw positions have priority, thus lengths are fixed accordingly, if `-r` is set. If raw positions do not match the verses, then verses have priority, thus raw positions (and eventually, the lengths in those cases) are fixed accordingly.
 
-### 
+* `-D` overrides the incorrectly computed differings (based on the [jaccard12](Commands#jaccard) command) with the correct value.
+* `-C` overrides the incorrectly computed percentual covering with the correct value.
+* `-v` assumest that [versification](https://wiki.crosswire.org/Alternate_Versification) in the input was given with the KJV schema, and the output will use the LXX schema. This feature is incomplete and not fully tested.
+* `-u` prints the processed BRST dump, that is, it echoes the parsed and semantically checked, and eventually corrected statement file.
+* `-U` behaves like `-u`, but all other outputs are omitted.
+
+### Example uses
+
