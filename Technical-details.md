@@ -86,6 +86,8 @@ These lists above is a copy of the content of the file [qt/descriptions.h](https
 
 This part of the documentation is in progress. Please have a look on the corresponding [GitHub action](https://github.com/kovzol/bibref/blob/master/.github/workflows/build.yml).
 
+Important: Building bibref from source has the advantage that arbitrary SWORD modules can be used for the [lookup](Commands#lookup) command. On the other hand, the commands [lookupN](Commands#lookupN) will be created only for the modules LXX, SBLGNT and StatResGNT. The packaged versions (provided among the [Releases](https://github.com/kovzol/bibref/releases)) usually include only these modules and the KJV edition.
+
 ### GUI version
 
 We provide some [hints](https://github.com/kovzol/bibref/blob/master/qt/README.md) to help you build the graphical user interface.
