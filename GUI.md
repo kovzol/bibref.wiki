@@ -90,6 +90,7 @@ The status row shows the current row and column position of the cursor (Row and 
 
 * **New**: The editor area is cleared. Note that the text in the area cannot be recovered.
 * **Open...**: Open a statement from file. Currently, two folders are provided: the SBLGNT and StatResGNT folders. They contain statements in correspondence with the given Bible edition and the LXX module.
+* **Save As...**: Save the edited statement to a file.
 
 ### Prove menu
 
