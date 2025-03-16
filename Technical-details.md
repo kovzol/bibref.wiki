@@ -130,12 +130,12 @@ cd ..
 ```
 In addition, you need to download and compile the SWORD library for the web:
 ```commandline
-git clone https://github.com/kovzol/crosswire-sword-mirror
-cd crosswire-sword-mirror
+svn co https://crosswire.org/svn/sword/trunk/ sword
+cd sword
 mkdir build
 cd build
-emcmake cmake -DSWORD_BUILD_UTILS=No -DSWORD_BUILD_EXAMPLES=No -DLIBSWORD_LIBRARY_TYPE=Static ..
-make sword_static
+emcmake cmake -DSWORD_BUILD_UTILS=No -DSWORD_BUILD_EXAMPLES=No -DLIBSWORD_LIBRARY_TYPE=Static -DCMAKE_CXX_FLAGS=-sUSE_ZLIB ..
+yes | make sword_static
 make install
 cd ../..
 ```
