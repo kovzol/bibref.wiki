@@ -119,6 +119,8 @@ to start the program with a user friendly command line interface (with colors). 
 
 Before building the web version, you need to build the native Linux version (see above). Then run: `echo quit | ./bibref -a` to create the database cache.
 
+##### Building SWORD via emscripten
+
 Now, you need to install [emscripten](https://emscripten.org), a C/C++ cross-compiler for the web, and activate it:
 ```commandline
 git clone https://github.com/emscripten-core/emsdk.git
@@ -139,6 +141,8 @@ yes | make sword_static
 make install
 cd ../..
 ```
+##### Building bibref via emscripten
+
 Then, you need to cross-compile bibref for the web:
 ```commandline
 mkdir build-wasm
