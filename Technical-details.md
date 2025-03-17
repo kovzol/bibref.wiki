@@ -1,5 +1,17 @@
 These pieces of information are collected for programmers and researchers.
 
+## SWORD modules
+
+bibref uses the [SWORD library](https://www.crosswire.org/sword/index.jsp) to display passages from Bible editions quickly, and to use them to work with an [internal database](Indexing-the-Bible-editions) later, which is then maintained independently by bibref.
+
+In general, SWORD modules can be stored in a system-wide folder (this is usually maintained by SWORD's own command line tools or via its API), or stored in the user's home folder. bibref has no access to the system-wide folder, therefore, it tries to create such a folder for the current user on startup. If there is already such a folder (this means: `~/.sword` on macOS, Linux and [Windows/MSYS2](https://msys2.org); and something like `C:\Users\Joe\AppData\Roaming\.sword` on Windows, here `Joe` is the user name for the current user), then bibref leaves it as is and nothing will be installed (or overwritten). Therefore, if you already have a SWORD installation with other software, you need to install all required modules by yourself. (bibref currently has extra support for the modules LXX, SBLGNT and StatResGNT.)
+
+If you do not have any SWORD modules installed in the current user's home folder, then bibref will create that folder.
+
+In many cases, you do not need to have any SWORD modules installed unless you want to use the [lookup](Commands#lookup) command. On the other hand, if the internal database is removed or not found, it must be recreated by bibref when issuing the [addbooks](Commands#addbooks) command (explicitly or implicitly). Recreating a cache always requires that the corresponding SWORD module is present.
+
+If your Windows system has an MSYS2 installation and you start bibref inside it, the program will look for the available SWORD modules in the `~/.sword` folder. To make sure that the Windows version of bibref finds the SWORD modules in a folder like like `C:\Users\Joe\AppData\Roaming\.sword`, you need to start the program outside the MSYS2 installation, that is, either by double-clicking on it, or starting it from `cmd.exe` or another terminal that is independent from the MSYS2 system.
+
 ## Indexing the Bible editions
 
 After using the `addbooks` command for the first time (it takes a couple of seconds), a folder named `bibref-addbooks-cache` will be created in the current working directory to speed up the next startup of this command. In some versions of bibref, this process has been done in advance, for example, on Windows and on Mac.
