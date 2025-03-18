@@ -6,4 +6,4 @@ For each book in the Bible edition, a linear search will be performed via [std::
 
 ## Lookup a passage in the internal database
 
-For the given passage, a linear search will be performed in the [vector](https://en.cppreference.com/w/cpp/container/vector) of verses. This is usually fast since the maximum number of verses is below 2600 (for LXX Psalms, and below 1600 for other books).
+For the given passage, a linear search will be performed in the [std::vector](https://en.cppreference.com/w/cpp/container/vector) of verses. This is usually fast since the maximum number of verses is below 2600 (for LXX Psalms, and below 1600 for other books).
