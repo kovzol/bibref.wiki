@@ -45,8 +45,6 @@ Syntax: `latintextN` *text*
 
 Put the Latin transcription *text* in clipboard N. Examples: `latintext1 ueos`, `latintext2 ihsoyxristoy`. Note: Do not use any other character in the *text* than the letters [a-z](Glossary#a-z-format), that is, do not use any spaces, either.
 
-* See [algorithmic description](Algorithms#Lookup-a-passage-in-the-internal-database)
-
 ### findN
 Syntax: `findN` *Bible*
 
@@ -83,6 +81,8 @@ Syntax: `lookupN` *Bible* *book* *passage*
 Search for the given *passage* in the given *book* in the given *Bible* edition and put its Latin transcription in clipboard N. Example: `lookup2 StatResGNT Mark 1:1`. Here `lookup2 StatResGNT Matthew 28:21` will give an error.
 
 The `lookupN` command requires to have the books already loaded via the `addbooks` command first.
+
+* See [algorithmic description](Algorithms#Lookup-a-passage-in-the-internal-database)
 
 ### tokens
 Syntax: `tokens` *Bible* *book* *verse*
