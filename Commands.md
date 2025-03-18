@@ -89,9 +89,11 @@ Syntax: `tokens` *Bible* *book* *verse*
 
 Search for the given *verse* in the given *book* in the given *Bible* edition (similarly to the command `lookup`), but the output is shown in a tokenized form. Tokens are usually words or set of words. Currently, tokenization is done via [Strong's numbers](https://en.wikipedia.org/wiki/Strong%27s_Concordance) and read from the modules given in the SWORD library. Not all modules provide the Strong's numbers, for example, SBLGNT does not have this feature (but StatResGNT has).
 
-Examples: `tokens LXX Genesis 1:1` gives the list 1722 746 4160 3588 2316 3588 3772 2532 3588 1093, or `tokens StatResGNT Matthew 1:2" gives the list 11 1080 3588 2464 2464 1161 1080 3588 2384 2384 1161 1080 3588 2455 2532 3588 80 846 (this latter can be checked at the [collation page of StatResGNT](https://greekcntr.org/collation/index.htm?v=40001002)).
+Examples: `tokens LXX Genesis 1:1` gives the list 1722 746 4160 3588 2316 3588 3772 2532 3588 1093, or `tokens StatResGNT Matthew 1:1` gives the list 976 1078 2424 5547 5207 1138 5207 11 (this latter can be checked at the [collation page of StatResGNT](https://greekcntr.org/collation/index.htm?v=40001001)).
 
 The `tokens` command requires to have the books already loaded via the `addbooks` command first.
+
+* See [algorithmic description](Algorithms#Lookup-a-passage-as-tokens).
 
 ### search
 Syntax: `search` *Bible* *token1* *token2* ... *tokenN* *maxlength*
@@ -102,6 +104,8 @@ Using tokens may help checking the text from a different point of view. Example:
 
 The `search` command requires to have the books already loaded via the `addbooks` command first.
 
+* See [algorithmic description](Algorithms#Find-a-given-tokenset-in-a-Bible-edition).
+
 ### raw
 Syntax: `raw` *Bible* *book* *start* *length*
 
@@ -109,12 +113,16 @@ Show the raw Latin [a-z](Glossary#a-z-format) transcription of a passage in the 
 
 The `raw` command requires to have the books already loaded via the `addbooks` command first.
 
+* See [algorithmic description](Algorithms#Get-raw-text).
+
 ### rawN
 Syntax: `rawN` *Bible* *book* *start* *length*
 
 Put a passage in the given *book* in the given *Bible* edition, beginning with the *start* position on *length* characters, in clipboard N. Example: `raw1 LXX Genesis 1 10` puts the first 10 Greek letters of LXX in clipboard 1.
 
 The `rawN` command requires to have the books already loaded via the `addbooks` command first.
+
+* See [algorithmic description](Algorithms#Get-raw-text).
 
 ### minunique1
 Syntax: `minunique1` *Bible*
