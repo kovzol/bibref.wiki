@@ -52,6 +52,8 @@ Search for the text of clipboard N in the given *Bible*. Example: `find1 LXX`, `
 
 This command requires to have the books already loaded via the `addbooks` command first.
 
+* See [algorithmic description](Find-a-given-text-in-a-Bible-edition).
+
 ### lengthN
 Syntax: `lengthN`
 
