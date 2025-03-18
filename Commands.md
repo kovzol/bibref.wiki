@@ -82,7 +82,7 @@ Search for the given *passage* in the given *book* in the given *Bible* edition 
 
 The `lookupN` command requires to have the books already loaded via the `addbooks` command first.
 
-* See [algorithmic description](Algorithms#Lookup-a-passage-in-the-internal-database)
+* See [algorithmic description](Algorithms#Lookup-a-passage-in-the-internal-database).
 
 ### tokens
 Syntax: `tokens` *Bible* *book* *verse*
