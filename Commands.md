@@ -45,6 +45,8 @@ Syntax: `latintextN` *text*
 
 Put the Latin transcription *text* in clipboard N. Examples: `latintext1 ueos`, `latintext2 ihsoyxristoy`. Note: Do not use any other character in the *text* than the letters [a-z](Glossary#a-z-format), that is, do not use any spaces, either.
 
+* See [algorithmic description](Algorithms#Lookup-a-passage-in-the-internal-database)
+
 ### findN
 Syntax: `findN` *Bible*
 
