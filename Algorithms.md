@@ -18,4 +18,4 @@ For each book in the Bible edition, a linear search will be performed in the [st
 
 ## Get raw text
 
-The text is retrieved via its starting position and length which can be considered immediate.
+The text is retrieved via its starting position and length, hence the operation is immediate.
