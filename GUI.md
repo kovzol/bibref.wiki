@@ -80,7 +80,7 @@ The Statement Editor window consists of three parts (from top to bottom):
 
 An explanation of the options of the statement menu can be found below.
 
-The editor area shows the currently edited statement with syntax highlighting.
+The editor area shows the currently edited statement with syntax highlighting. Basic text editing features are supported with simple text search (by pressing `Ctrl-F`, `F3` or `Shift-F3` on most operating systems, or their counterparts, accordingly).
 
 The status row shows the current row and column position of the cursor (Row and Col).
 
