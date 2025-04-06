@@ -44,7 +44,7 @@ The main menu consists of several menus.
 * **Lookup...**: Search for a verse in a book in the given Bible edition. See also [lookup](Commands#lookup).
 * **Lookup 1...**: Search for a verse in a book in the given Bible edition and put it in clipboard 1. See also [lookupN](Commands#lookupN).
 * **Lookup 2...**: Search for a verse in a book in the given Bible edition and put it in clipboard 2. See also [lookupN](Commands#lookupN).
-* **Tokens...*: Search for a tokenized verse in a book in the given Bible edition. See also [tokens](Commands#tokens).
+* **Tokens...**: Search for a tokenized verse in a book in the given Bible edition. See also [tokens](Commands#tokens).
 
 ### Quotation menu
 
