@@ -70,7 +70,7 @@ If the statement has a semantical error, bibref shows one of the following error
 1. The length, given as the second parameter in parenthesis, describes a different quantity than the first parameter (which is an interval). Auto-resolution will change the length according to the interval length.
 2. The Bible passage and the raw position (given in parenthesis) are controversial, they do not define the same text. Auto-resolution will fix the raw position to match the passage.
 3. The Bible passage and the raw position (given in parenthesis) do not define the same text, since the Bible passage is defined incorrectly.
-4. There is an Old Testament book given among the fragments that was not introduced in the headline.
+4. There is an Old Testament book given among the fragments that was not introduced in the headline, or the given headline interval is too narrow.
 5. The Bible passage defined in the introduction does not match to the a-z form defined later, they differ.
 6. A textual expression was mentioned in the explanation of an introductory text, but it cannot be found in the introduction.
 7. The Bible passage defined in the New Testament fragment does not match to the a-z form defined later, they differ.
