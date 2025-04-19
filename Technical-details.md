@@ -264,7 +264,7 @@ yes | make sword_static
 make install
 cd ../..
 ```
-#### Create the translation files
+#### Creating the translation files
 
 Enter
 ```commandline
