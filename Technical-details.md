@@ -264,6 +264,15 @@ yes | make sword_static
 make install
 cd ../..
 ```
+#### Create the translation files
+
+Enter
+```commandline
+cd qt
+lupdate -tr-function-alias QT_TRANSLATE_NOOP=TR mainwindow.cpp statementwindow.cpp editor.cpp -ts hu.ts
+cd ..
+```
+
 #### Building bibref via Qt and emscripten
 
 [Install](https://www.qt.io/download-dev) a recent Qt (in the example below, 6.9.0) in the folder `~/Qt` by adding WebAssembly support (multi-threaded). We assume that Linux is used for the process.
