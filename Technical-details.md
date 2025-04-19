@@ -235,11 +235,11 @@ sudo make install
 ```
 To run bibref, enter `./bibref`.
 
-#### Web version with GUI (Qt)
+### Web version with GUI (Qt)
 
 Before building the web version, you need to build the native Linux version (see above). Then run: `echo quit | ./bibref -a` to create the database cache. (This step is the same as above for the web version without GUI.)
 
-##### Building SWORD via emscripten
+#### Building SWORD via emscripten
 
 Now, you need to install [emscripten](https://emscripten.org), a C/C++ cross-compiler for the web, and activate it:
 ```commandline
@@ -264,7 +264,7 @@ yes | make sword_static
 make install
 cd ../..
 ```
-##### Building bibref via Qt and emscripten
+#### Building bibref via Qt and emscripten
 
 [Install](https://www.qt.io/download-dev) a recent Qt (in the example below, 6.9.0) in the folder `~/Qt` by adding WebAssembly support (multi-threaded). We assume that Linux is used for the process.
 
