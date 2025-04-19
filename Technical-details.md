@@ -145,6 +145,8 @@ cd ..
 In addition, you need to download and compile the SWORD library for the web:
 ```commandline
 svn co https://crosswire.org/svn/sword/trunk/ sword
+git clone https://github.com/kovzol/crosswire-sword-mirror
+cp -a crosswire-sword-mirror/src/utilfuns/zlib sword/src/utilfuns
 cd sword
 mkdir build
 cd build
@@ -232,6 +234,50 @@ cmake ..
 sudo make install
 ```
 To run bibref, enter `./bibref`.
+
+#### Web version with GUI (Qt)
+
+Before building the web version, you need to build the native Linux version (see above). Then run: `echo quit | ./bibref -a` to create the database cache. (This step is the same as above for the web version without GUI.)
+
+##### Building SWORD via emscripten
+
+Now, you need to install [emscripten](https://emscripten.org), a C/C++ cross-compiler for the web, and activate it:
+```commandline
+git clone https://github.com/emscripten-core/emsdk.git
+cd emsdk
+./emsdk install 3.1.70
+./emsdk activate 3.1.70
+cd ..
+. emsdk/emsdk_env.sh
+```
+Note that the Emscripten version needs to be the same as recommended in [Qt's WebAssembly reference](https://doc.qt.io/qt-6/wasm.html), here we use version 3.1.70 which is the requirement for Qt 6.9.
+Now, you need to download and compile the SWORD library for the web:
+```commandline
+svn co https://crosswire.org/svn/sword/trunk/ sword
+git clone https://github.com/kovzol/crosswire-sword-mirror
+cp -a crosswire-sword-mirror/src/utilfuns/zlib sword/src/utilfuns
+cd sword
+mkdir build
+cd build
+emcmake cmake -DSWORD_BUILD_UTILS=No -DSWORD_BUILD_EXAMPLES=No -DLIBSWORD_LIBRARY_TYPE=Static -DCMAKE_CXX_FLAGS=-sUSE_ZLIB ..
+yes | make sword_static
+make install
+cd ../..
+```
+##### Building bibref via Qt and emscripten
+
+[Install](https://www.qt.io/download-dev) a recent Qt (in the example below, 6.9.0) in the folder `~/Qt` by adding WebAssembly support (multi-threaded). We assume that Linux is used for the process.
+
+Now, you can cross-compile bibref-qt for the web:
+```commandline
+cd qt
+mkdir build-wasm
+cd build-wasm
+~/Qt/6.9.0/wasm_multithread/bin/qt-cmake -DBIBREF_ADDBOOKS_CACHE_FOLDER=../../bibref-addbooks-cache ..
+cmake --build .
+make install
+```
+As a result, you will have all files that needed for the HTML version in the folder `html-output`.
 
 ## BRST language
 
