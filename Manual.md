@@ -40,8 +40,8 @@ Most users may be interested in the graphical user interface (GUI) which is avai
 
 Researchers may be interested in a terminal based interface, being available on Windows, macOS, Linux and the web. Currently, the web based interface is the simplest variant that can be immediately used online in the following versions:
 
-* [Autocomplete with mouse](https://matek.hu/zoltan/bibref/index-jt.html)
 * [Double-tab, no mouse](https://matek.hu/zoltan/bibref/index-jt-dt.html)
+* [Autocomplete with mouse](https://matek.hu/zoltan/bibref/index-jt.html)
 * [Simple](https://matek.hu/zoltan/bibref/index-midi.html)
 * [Minimalistic](https://matek.hu/zoltan/bibref/index-minimal.html)
 
