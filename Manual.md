@@ -51,7 +51,7 @@ Linux users may install the terminal based version here:
 
 [![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/bibref)
 
-Windows and macOS users need to [compile bibref](Technical-details#Building-bibref) on their own if they would like to use the terminal natively.
+Windows and macOS users need to [compile bibref](Building-bibref) on their own if they would like to use the terminal natively.
 
 * Read more on the [Terminal based interface](Terminal-based-interface).
 
