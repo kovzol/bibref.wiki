@@ -30,7 +30,7 @@ Visualization of research results is a second priority of the program. To obtain
 
 ![A bibref version based on the Qt graphical framework](https://github.com/kovzol/bibref/raw/master/bibref-qt.png)
 
-Most users may be interested in the graphical user interface (GUI) which is available on Windows, macOS and Linux. The newest version can be downloaded at the [Releases](https://github.com/kovzol/bibref/releases) page.
+Most users may be interested in the graphical user interface (GUI) which is available on Windows, macOS and Linux, or on the web. The newest version can be downloaded or tried out online at the [Releases](https://github.com/kovzol/bibref/releases) page.
 
 * Read more on the [GUI](GUI).
 
