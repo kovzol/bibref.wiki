@@ -231,6 +231,7 @@ To build bibref, type:
 mkdir build
 cd build
 cmake ..
+make
 sudo make install
 ```
 To run bibref, enter `./bibref`.
@@ -283,7 +284,10 @@ cd qt
 mkdir build-wasm
 cd build-wasm
 ~/Qt/6.9.0/wasm_multithread/bin/qt-cmake -DBIBREF_ADDBOOKS_CACHE_FOLDER=../../bibref-addbooks-cache ..
-cmake --build .
+# Alternatively:
+# cmake -DCMAKE_TOOLCHAIN_FILE=~/Qt/6.9.0/wasm_multithread/lib/cmake/Qt6/qt.toolchain.cmake \
+#  -DBIBREF_ADDBOOKS_CACHE_FOLDER=../../bibref-addbooks-cache ..
+make
 make install
 ```
 As a result, you will have all files that needed for the HTML version in the folder `html-output`.
