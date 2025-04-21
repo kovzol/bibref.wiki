@@ -6,7 +6,157 @@ Note: Building bibref from source has the advantage that arbitrary SWORD modules
 
 ## GUI version
 
-We provide some [hints](https://github.com/kovzol/bibref/blob/master/qt/README.md) to help you build the graphical user interface.
+The easiest way is to use [Qt Creator](https://doc.qt.io/qtcreator/) to build the GUI version. It can be installed from [Qt's website](https://www.qt.io/download-dev) by installing the full Qt framework (or just a part of it). The project https://github.com/kovzol/bibref has to be loaded. After a successful automatic configuration, the build process should work as expected. Note that there are several dependencies that must be installed before configuring the project (see below).
+
+A [GitHub Actions script](https://github.com/kovzol/bibref/blob/master/.github/workflows/build.yml) can help you build the graphical user interface without Qt Creator (just by using the command line). The instructions below are more or less the same steps (in some case, they are a bit simplified).
+
+For each platform there are detailed instructions below.
+
+### Windows
+
+bibref can be compiled with [MSYS2/MINGW64](https://www.msys2.org/docs/environments/) on native Windows or on [Wine](https://github.com/msys2/MSYS2-packages/issues/682#issuecomment-1836544182). The required MSYS2 packages are:
+
+* `mingw-w64-x86_64-gcc`
+* `mingw-w64-x86_64-make` (or `mingw-w64-x86_64-ninja`, in this wiki we use *make*)
+* `mingw-w64-x86_64-cmake`
+* `mingw-w64-x86_64-pkgconf`
+* `mingw-w64-x86_64-boost`
+* `mingw-w64-x86_64-clang`
+* `mingw-w64-x86_64-qt6-base`
+* `mingw-w64-x86_64-qt6-tools`
+* `mingw-w64-x86_64-qt6-translations`
+* `mingw-w64-x86_64-readline`
+* `mingw-w64-x86_64-zlib`
+* `mingw-w64-x86_64-qt6-svg`
+* `mingw-w64-x86_64-graphviz`
+
+If you want to create a package later (see the file [RELEASING.md](https://github.com/kovzol/bibref/blob/master/RELEASING.md#windows)), you need additionally:
+
+* `mingw-w64-x86_64-ntldd`
+* `unzip`
+* `zip`
+and the [Inno Setup Compiler](https://jrsoftware.org/isdl.php).
+
+To install all the MSYS2 requirements, type
+```
+pacman -S base-devel mingw-w64-x86_64-gcc mingw-w64-x86_64-make \
+ mingw-w64-x86_64-cmake mingw-w64-x86_64-pkgconf \
+ mingw-w64-x86_64-boost mingw-w64-x86_64-clang \
+ mingw-w64-x86_64-qt6-base mingw-w64-x86_64-qt6-tools \
+ mingw-w64-x86_64-qt6-translations mingw-w64-x86_64-readline \
+ mingw-w64-x86_64-zlib ntdll unzip zip
+```
+in the MSYS2 command window.
+
+Then, prepare the source code for compilation:
+```
+git clone https://github.com/kovzol/bibref
+cd bibref
+wget https://www.crosswire.org/ftpmirror/pub/sword/source/v1.9/sword-1.9.0.tar.gz
+mkdir orig
+cd orig
+tar xzf ../sword-1.9.0.tar.gz || true
+patch -i ../sword-patch-mingw64.diff -p1
+cp ../FindRegex.cmake sword-1.9.0/cmake
+sed -i 's/2.6.0/3.5.0/' sword-1.9.0/CMakeLists.txt
+```
+
+Now, build the SWORD library:
+```
+cd sword-1.9.0
+mkdir build
+cd build
+CC=clang CXX=clang++ cmake -DCMAKE_INSTALL_PREFIX=/mingw64 \
+ -DSWORD_LINK_LIBRARIES="-lcurl" -G "MinGW Makefiles" ..
+mingw32-make install
+cd ../../..
+```
+
+It is mandatory to build the command-line version of bibref first:
+```
+mkdir build
+cd build
+CC=clang CXX=clang++ cmake -G "MinGW Makefiles" ..
+mingw32-make install || true
+```
+This will install the SWORD modules as well.
+
+Finally, build the Qt version:
+```
+cd ../qt
+mkdir build
+cd build
+CC=clang CXX=clang++ cmake -G "MinGW Makefiles" ..
+mingw32-make
+```
+bibref can now be started by typing `./bibref-qt`.
+
+When cross-compiling for Wine, it may be helpful to read some hints on [Compiling and running bibref-qt on Wine](https://matek.hu/zoltan/blog-20240822.php).
+
+### macOS
+
+First, you need to get [Homebrew](https://brew.sh/). After installing it, type the following:
+
+```
+brew install cmake boost bison m4 qt graphviz
+```
+
+Now, to build SWORD:
+```
+curl -O https://www.crosswire.org/ftpmirror/pub/sword/source/v1.9/sword-1.9.0.tar.gz
+tar xzf sword-1.9.0.tar.gz
+cd sword-1.9.0
+./configure
+make
+sudo make install
+cd ..
+```
+
+Continue with building bibref.
+The first two steps allow to use the correct version of bison and m4 during the cmake configuration.
+```
+export PATH="$(brew --prefix bison)/bin:$PATH"
+export PATH="$(brew --prefix m4)/bin:$PATH"
+git clone https://github.com/kovzol/bibref
+cd bibref
+mkdir build
+cd build
+cmake ..
+make install || true
+cd ../qt
+mkdir build
+cd build
+cmake ..
+make
+```
+
+Now, bibref can be started by typing `./bibref-qt`.
+
+### Linux
+
+We assume you use Ubuntu Linux 24.04. Type the following:
+
+```
+sudo apt install libsword-common libsword-dev git cmake build-essential \
+ libreadline-dev libboost-dev libboost-filesystem-dev bison flex subversion
+```
+
+Now type:
+```
+git clone https://github.com/kovzol/bibref
+cd bibref
+mkdir build
+cd build
+cmake ..
+make install || true
+cd ../qt
+mkdir build
+cd build
+cmake ..
+make
+```
+
+Finally, bibref can be started by typing `./bibref-qt`.
 
 ## Terminal based versions
 
