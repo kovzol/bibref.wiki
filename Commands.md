@@ -183,6 +183,15 @@ This command does not require any parameters. Its only possible usage is `jaccar
 
 The bibref program has a preference to use the Jaccard difference, mainly in the statement analysis (see below).
 
+### nearest12
+Syntax: `nearest12`
+
+Assume there is a longer passage stored in clipboard 1, maybe a verse or a couple of verses, from the Old Testament. We know that some words or a longer part of clipboard 1 is quoted in the New Testament. We know exactly the quotation so we store it in clipboard 2. Now, the question is: Can we find a subtext of clipboard 1 which is as close to clipboard 2 as possible?
+
+The algorithm behind the command `nearest12` finds a subtext of clipboard 1 which has a minimal Jaccard difference to clipboard 2.
+
+This command does not require any parameters. Its only possible usage is `nearest12`. Example: We assume that clipboard 1 contains **abcdefabcdefabcghi** and clipboard2 contains **cdebcdgh**. Now `nearest12` returns 0.428571 for the minimal Jaccard distance by finding the subtext *cdefabcd*.
+
 ### sql
 Syntax: `sql` *switch*
 
