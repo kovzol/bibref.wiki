@@ -34,6 +34,7 @@ The main menu consists of several menus.
 * **Text 2...**: Put a Greek text in clipboard 2. See also [textN](Commands#textN).
 * **Latin text 1...**: Put a [Latin text](Glossary#a-z-format) in clipboard 1. See also [latintextN](Commands#latintextN).
 * **Latin text 2...**: Put a [Latin text](Glossary#a-z-format) in clipboard 2. See also [latintextN](Commands#latintextN).
+* **Nearest 12**: Search for a subtext of clipboard 1 that is the closest possible text to the one in clipboard 2. See also [nearest12](Commands#nearest12).
 * **Find 1...**: Search for the text given in clipboard 1 in a Bible edition. See also [findN](Commands#findN).
 * **Find 2...**: Search for the text given in clipboard 2 in a Bible edition. See also [findN](Commands#findN).
 * **Search...**: Search for a set of tokens on a maximal length in a Bible edition. See also [search](Commands#search).
