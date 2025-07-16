@@ -57,7 +57,7 @@ Windows and macOS users need to [compile bibref](Building-bibref) on their own i
 
 ### bibref as a Python module
 
-This experimental platform allows programmers to access to bibref's commands via a simple interface. The terminal based version of bibref must be preinstalled before using the Python module.
+This experimental platform allows programmers to access to bibref's commands via a simple interface. The terminal based version of bibref must be preinstalled before using the Python module. Communication between the module and the preinstalled command line interface is performed via Python's [pexpect](https://pexpect.readthedocs.io/en/stable/) module.
 
 The Python module is located in the `py` folder of the main directory of the project. An example use case is provided in the file `module-demo.py`. For example, the following piece of code loads the module first, then it finds the longest possible quoted text in Psalms 2 from the LXX Bible edition, according to the SBLGNT text (it is 131). Then, a Greek text is put into clipboard 1, which is then searched in the LXX and StatResGNT Bible editions:
 ```python
