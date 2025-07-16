@@ -55,6 +55,22 @@ Windows and macOS users need to [compile bibref](Building-bibref) on their own i
 
 * Read more on the [Terminal based interface](Terminal-based-interface).
 
+### bibref as a Python module
+
+This experimental platform allows programmers to access to bibref's commands via a simple interface. The terminal based version of bibref must be preinstalled before using the Python module.
+
+The Python module is located in the `py` folder of the main directory of the project. An example use case is provided in the file `module-demo.py`. For example, the following piece of code loads the module first, then it finds the longest possible quoted text in Psalms 2 from the LXX Bible edition, according to the SBLGNT text (it is 131). Then, a Greek text is put into clipboard 1, which is then searched in the LXX and StatResGNT Bible editions:
+```python
+from bibref.tools import *
+print(getrefs_maxlength("SBLGNT LXX Psalms 2"))
+text_n(1, "υιος μου ει συ εγω σημερον γεγεννηκα σε")
+print(find_n(1, "LXX"))
+print(find_n(1, "StatResGNT"))
+```
+The list of currently supported commands can be found in the file `py/bibref/tools.py` when starting from the main directory of the project.
+
+Further use cases can be found in the [isbtf-lxx-nt-tools](https://github.com/kovzol/isbtf-lxx-nt-tools) project.
+
 ## Authors and copyright
 
 See the [Authors](Authors) page.
