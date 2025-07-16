@@ -1,5 +1,14 @@
 Since March 2024 bibref comes with a graphical user interface that is based on [Qt](https://qt.io/). It is currently available in English and Hungarian.
 
+There are multiple platforms provided, available on the project's [Releases](https://github.com/kovzol/bibref/releases) page:
+
+* Microsoft Windows
+* macOS
+* Linux (via flatpak or Flathub)
+* offline web application
+
+These versions work almost identically, except that the offline web application restricts file operations inside the browser's local storage, and it cannot display the visualized statements directly (but it can open them inside GraphViz Online in a different tab, see below). In addition, it does not provide some decorations in the menus.
+
 ## The main application window
 
 ![The main application window](https://github.com/kovzol/bibref/blob/master/bibref-qt.png)
@@ -26,7 +35,7 @@ The main menu consists of several menus.
 ### File menu
 
 * **Add books**: In most cases, this is the first action to be taken in the program, to make it possible to work with most of the commands. See also [addbooks](Commands#addbooks).
-* **Quit**: Exit the application. See also [quit](Commands#quit).
+* **Quit**: Exit the application. See also [quit](Commands#quit). (This option is not present in the offline web application. Instead, the application can be stopped by closing the window or tab in the browser.)
 
 ### Edit menu
 
