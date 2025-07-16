@@ -2,10 +2,10 @@ Since March 2024 bibref comes with a graphical user interface that is based on [
 
 There are multiple platforms provided, available on the project's [Releases](https://github.com/kovzol/bibref/releases) page:
 
-* Microsoft Windows
-* macOS
-* Linux (via flatpak or Flathub)
-* offline web application
+* Microsoft Windows,
+* macOS,
+* Linux (via flatpak or [Flathub](https://flathub.org/apps/io.github.kovzol.bibref)),
+* [offline web application](https://matek.hu/zoltan/bibref-qt/) (since April 2025).
 
 These versions work almost identically, except that the offline web application restricts file operations inside the browser's local storage, and it cannot display the visualized statements directly (but it can open them inside GraphViz Online in a different tab, see below). In addition, it does not provide some decorations in the menus.
 
