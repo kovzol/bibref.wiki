@@ -55,6 +55,7 @@ During a line-by-line analysis, the following checks are performed:
 15. The Old Testament headline passage has least one fragment from the specified book.
 16. The Old Testament headline covers all fragments that are defined later.
 17. The Old Testament fragments do not overlap.
+18. The OT headlines cover all fragments from the OT.
 
 Certain checks may be done multiple times (if there are more Old Testament headlines, more introductory texts in the New Testament, or more fragments).
 
@@ -89,6 +90,7 @@ If the statement has a semantical error, bibref shows one of the following error
 20. The statement contains a non-identifiable character.
 21. The statement contains a string that is not closed with an apostrophe or a quotation mark.
 22. The statement cannot be fully parsed because it is syntactically incorrect.
+23. The OT headlines do not cover all fragments from the OT.
 
 These lists above is a copy of the content of the file [qt/descriptions.h](https://github.com/kovzol/bibref/blob/master/qt/descriptions.h). These explanatory texts are shown in the [GUI](GUI) version in the Analyze window as a tooltip for shorter messages that are displayed also in the terminal based versions with a short reference to the message number, beginning with an I (info), W (warning) or E (error).
 
