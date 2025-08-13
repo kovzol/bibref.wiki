@@ -7,7 +7,7 @@ There are multiple platforms provided, available on the project's [Releases](htt
 * Linux (via flatpak or [Flathub](https://flathub.org/apps/io.github.kovzol.bibref)),
 * [offline web application](https://matek.hu/zoltan/bibref-qt/) (since April 2025).
 
-These versions work almost identically, except that the offline web application restricts file operations inside the browser's local storage, and it cannot display the visualized statements directly (but it can open them inside GraphViz Online in a different tab, see below). In addition, it does not provide some decorations in the menus.
+These versions work almost identically, except that the offline web application restricts file operations inside the browser's local storage, and it does not provide some decorations in the menus.
 
 ## The main application window
 
