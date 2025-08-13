@@ -197,9 +197,7 @@ cd ..
 ```
 In addition, you need to download and compile the SWORD library for the web:
 ```commandline
-svn co https://crosswire.org/svn/sword/trunk/ sword
 git clone https://github.com/kovzol/crosswire-sword-mirror
-cp -a crosswire-sword-mirror/src/utilfuns/zlib sword/src/utilfuns
 cd sword
 mkdir build
 cd build
@@ -308,9 +306,7 @@ cd ..
 Note that the Emscripten version needs to be the same as recommended in [Qt's WebAssembly reference](https://doc.qt.io/qt-6/wasm.html), here we use version 3.1.70 which is the requirement for Qt 6.9.
 Now, you need to download and compile the SWORD library for the web:
 ```commandline
-svn co https://crosswire.org/svn/sword/trunk/ sword
 git clone https://github.com/kovzol/crosswire-sword-mirror
-cp -a crosswire-sword-mirror/src/utilfuns/zlib sword/src/utilfuns
 cd sword
 mkdir build
 cd build
@@ -318,6 +314,19 @@ emcmake cmake -DSWORD_BUILD_UTILS=No -DSWORD_BUILD_EXAMPLES=No -DLIBSWORD_LIBRAR
 yes | make sword_static
 make install
 cd ../..
+```
+
+### Building GraphViz via emscripten
+
+First, download a recent version of GraphViz, then compile it, and install it for the WebAssembly platform:
+```commandline
+wget https://gitlab.com/api/v4/projects/4207231/packages/generic/graphviz-releases/13.1.2/graphviz-13.1.2.tar.gz
+tar xzf graphviz-13.1.2.tar.gz
+cd graphviz-13.1.2
+emconfigure ./configure CFLAGS="-sUSE_ZLIB -pthread" LDFLAGS="-sUSE_ZLIB -pthread" \
+ --disable-shared --enable-static --with-qt=no --prefix=$EMSDK/upstream/emscripten/cache/sysroot
+make -i
+make -i install
 ```
 
 ### Creating the translation files
