@@ -331,12 +331,15 @@ make -i install
 
 ### Creating the translation files
 
-Enter
+As an option, enter
 ```commandline
 cd qt
-lupdate -tr-function-alias QT_TRANSLATE_NOOP=TR mainwindow.cpp statementwindow.cpp editor.cpp -ts hu.ts
+for i in hu de; do
+ lupdate -tr-function-alias QT_TRANSLATE_NOOP=TR mainwindow.cpp statementwindow.cpp editor.cpp -ts $i.ts
+ done
 cd ..
 ```
+Alternatively, building the native GUI version (see above) will create the language files as well.
 
 ### Building bibref via Qt and emscripten
 
