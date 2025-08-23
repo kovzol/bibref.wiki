@@ -1,4 +1,4 @@
-Since March 2024 bibref comes with a graphical user interface that is based on [Qt](https://qt.io/). It is currently available in English and Hungarian.
+Since March 2024 bibref comes with a graphical user interface that is based on [Qt](https://qt.io/). It is currently available in English, German and Hungarian.
 
 There are multiple platforms provided, available on the project's [Releases](https://github.com/kovzol/bibref/releases) page:
 
