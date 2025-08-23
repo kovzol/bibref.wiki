@@ -47,7 +47,7 @@ The main menu consists of several menus.
 * **Find 1...**: Search for the text given in clipboard 1 in a Bible edition. See also [findN](Commands#findN).
 * **Find 2...**: Search for the text given in clipboard 2 in a Bible edition. See also [findN](Commands#findN).
 * **Search...**: Search for a set of tokens on a maximal length in a Bible edition. See also [search](Commands#search).
-* **Preferences...**: Set application preferences like the font size used in the application, debug mode in statement analysis, using a Koine Greek font when possible, show Greek tooltips in the visual diagrams, or limit the shown amount of characters in the clipboards. Preferences are saved in a dedicated folder as described in the [Qt documentation](https://doc.qt.io/qt-6/qsettings.html#locations-where-application-settings-are-stored).
+* **Preferences...**: Set application preferences like the language, the font size used in the application, debug mode in statement analysis, using a Koine Greek font when possible, show Greek tooltips in the visual diagrams, or limit the shown amount of characters in the clipboards. Preferences are saved in a dedicated folder as described in the [Qt documentation](https://doc.qt.io/qt-6/qsettings.html#locations-where-application-settings-are-stored).
 
 ### Passage menu
 
