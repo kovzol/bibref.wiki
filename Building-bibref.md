@@ -60,7 +60,7 @@ cp ../FindRegex.cmake sword-1.9.0/cmake
 sed -i 's/2.6.0/3.5.0/' sword-1.9.0/CMakeLists.txt
 ```
 
-Now, build the SWORD library:
+Now, build the SWORD library in the MSYS2/MINGW64 environment:
 ```
 cd sword-1.9.0
 mkdir build
