@@ -77,6 +77,7 @@ The main menu consists of several menus.
 * **Start bibref in a web terminal...**: Open the default web browser and navigate to an online version of bibref. Note that this may take a couple of seconds, depending on your browser and your operating system.
 * **About SWORD...**: Show the version of the SWORD library being used by bibref.
 * **About Qt...**: Show the version of the Qt framework being used by bibref.
+* **Technical information...*: Show additional information on the underlying libraries being used in bibref.
 
 ## The Statement Editor
 
