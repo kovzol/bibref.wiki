@@ -343,16 +343,16 @@ Alternatively, building the native GUI version (see above) will create the langu
 
 ### Building bibref via Qt and emscripten
 
-[Install](https://www.qt.io/download-dev) a recent Qt (in the example below, 6.9.0) in the folder `~/Qt` by adding WebAssembly support (multi-threaded). We assume that Linux is used for the process.
+You need to compile Qt for WebAssembly from source by following the steps at https://doc.qt.io/qt-6/wasm.html#building-qt-from-source. You will need to add configuration options `-feature-thread` and `-feature-wasm-exceptions` (and not use Asyncify), and use modules `-t qtbase -t qtdeclarative -t qtimageformats -t qsvgicon -t qsvg -t qtsvg -t SvgWidgets`. We assume that Linux is used for the process, and the final version of Qt for WebAssembly is located in the folder $QT6_WASM_BUILD.
 
 Now, you can cross-compile bibref-qt for the web:
 ```commandline
 cd qt
 mkdir build-wasm
 cd build-wasm
-~/Qt/6.9.0/wasm_multithread/bin/qt-cmake -DBIBREF_ADDBOOKS_CACHE_FOLDER=../../bibref-addbooks-cache ..
+$QT6_WASM_BUILD/qtbase/bin/qt-cmake -DBIBREF_ADDBOOKS_CACHE_FOLDER=../../bibref-addbooks-cache ..
 # Alternatively:
-# cmake -DCMAKE_TOOLCHAIN_FILE=~/Qt/6.9.0/wasm_multithread/lib/cmake/Qt6/qt.toolchain.cmake \
+# cmake -DCMAKE_TOOLCHAIN_FILE=$QT6_WASM_BUILD/qtbase/lib/cmake/Qt6/qt.toolchain.cmake \
 #  -DBIBREF_ADDBOOKS_CACHE_FOLDER=../../bibref-addbooks-cache ..
 make
 make install
