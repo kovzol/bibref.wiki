@@ -1,6 +1,6 @@
 ## Introduction
 
-This Bible study tool offers work on texts that are close to the oldest manuscripts. Since there are no punctuation (spaces, commas, periods) in the old texts, and there is no verse numbering, we consider each book of a Bible edition as a continuous raw text of Greek characters from α to ω. (To simplify working with texts, Greek characters are transcribed to latin characters a-y.)
+This Bible study tool offers work on texts that are close to the oldest manuscripts. Since there are no punctuation (spaces, commas, periods) in the old texts, and there is no verse numbering, we consider each book of a Bible edition as a continuous raw text of Greek characters from α to ω. (To simplify working with texts, Greek characters are transcribed to latin characters a-z.)
 
 A Bible edition is defined as an old compilation of books that are considered canonical. Definitely, we work with a set of Old Testament books, translated into Greek and presented as the electronic version of the Septuagint, identified with the name [LXX](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=LXX). Also, a set of Greek New Testament books are present, identified with the name [StatResGNT](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=StatResGNT).
 
