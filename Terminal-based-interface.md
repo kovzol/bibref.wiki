@@ -36,8 +36,8 @@ The outputs (and also the inputs) can be copied to another program by selecting 
 The simplest way to use the Linux terminal interface is to install it as [snap](https://snapcraft.io/bibref). Then, it can be started from the command line with the command `bibref`:
 ```
 $ bibref 
-This is bibref 2025Mar10, nice to meet you.
-Available Bible translations: KJV, LXX, SBLGNT.
+This is bibref 2025-12-07, nice to meet you.
+Available Bible translations: KJV, LXX, SBLGNT, StatResGNT.
 >>
 ```
 Similarly to [the web version](Terminal-based-interface#The-web-version), inputs can be typed after the `>>` prompt. Pressing `TAB` in the middle of typing a keyword will result in either finishing the keyword or showing a list of possible endings for the typed input.  Pressing `TAB` twice (when a word is not yet started to type) shows all possible keywords. As usual in terminal based software, the input must be entered by pressing the `ENTER` key.
@@ -119,5 +119,6 @@ Here
 * `-a` immediately issues the `addbooks` command to speed up starting the work.
 * `-c` enables colored output for certain messages of the program.
 
-### Limitations
-A limitation of the snap version is that the command line history is not saved at the end of a session. Inside sessions the command line history can be browsed with the arrow keys (`↑` and `↓`) and to search for a certain input, `Ctrl-R` can be used.
+### Readline support
+
+During terminal sessions the command line history can be browsed with the arrow keys (`↑` and `↓`) and to search for a certain input, `Ctrl-R` can be used. Further information on the available features can be found in the [GNU Readline Library manual](https://tiswww.case.edu/php/chet/readline/readline.html#Readline-Interaction).
