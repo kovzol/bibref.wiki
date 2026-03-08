@@ -213,7 +213,7 @@ The `statement` command requires to have the books already loaded via the `addbo
 ### diagram
 Syntax: `diagram` *format*
 
-If the statement analysis is successful, turn the output of the `statement` command into *format* (*info*, *graphviz*, *ps* or *svg*). By default, the output format is *info* (in this case, no change is made in the output of the `statement` command).
+If the statement analysis is successful, turn the output of the `statement` command into *format* (`info`, `graphviz`, `ps` or `svg`). By default, the output format is `info` (in this case, no change is made in the output of the `statement` command).
 
 By using this command, it is possible to export the statement diagram in the command line version in various formats. In the web based terminal version, the *svg* output is shown immediately as an SVG object in the terminal. In the [TeXmacs](https:/www.texmacs.org) plugin mode, the *ps* output is shown immediately as a PostScript figure in the bibref session.
 
@@ -222,7 +222,9 @@ This command is supported only in the command line version.
 ### help
 Syntax: `help` *command*
 
-Show some hints on usage of *command*, or get general help if no parameter is given. This command is supported only in the command line version.
+Show some hints on usage of *command*, or get general help if no parameter is given. If just the starting characters of the command are entered, then a short help for all those commands will be listed which start with the given characters. Examples: `help b` (it lists help for all commands since there is no command that starts with a **b**), `help l` (it lists help for the commands `latintextN`, `lengthN`, `lookup` and `lookupN`).
+
+This command is supported only in the command line version.
 
 ### quit
 Syntax: `quit`
