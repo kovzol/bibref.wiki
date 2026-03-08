@@ -192,11 +192,6 @@ The algorithm behind the command `nearest12` finds a subtext of clipboard 1 whic
 
 This command does not require any parameters. Its only possible usage is `nearest12`. Example: We assume that clipboard 1 contains **abcdefabcdefabcghi** and clipboard2 contains **cdebcdgh**. Now `nearest12` returns 0.428571 for the minimal Jaccard distance by finding the subtext *cdefabcd*.
 
-### sql
-Syntax: `sql` *switch*
-
-Set some outputs to be shown also as an SQL query if *switch* is `on`. This command is supported only in the command line version. Since it is deprecated, it may be removed in future versions. Examples: `sql on` or `sql off`. By default, this option is switched off.
-
 ### colors
 Syntax: `colors` *switch*
 
@@ -214,6 +209,15 @@ Statements are complex constructions, usually consisting of several lines. They 
 * See explanation of the [BRST language](Statements).
 
 The `statement` command requires to have the books already loaded via the `addbooks` command first, otherwise the evidences cannot be checked. This command implicitly uses several other commands like `lookupN`, `rawN` and `findN`.
+
+### diagram
+Syntax: `diagram` *format*
+
+If the statement analysis is successful, turn the output of the `statement` command into *format* (*info*, *graphviz*, *ps* or *svg*). By default, the output format is *info* (in this case, no change is made in the output of the `statement` command).
+
+By using this command, it is possible to export the statement diagram in the command line version in various formats. In the web based terminal version, the *svg* output is shown immediately as an SVG object in the terminal. In the [TeXmacs](https:/www.texmacs.org) plugin mode, the *ps* output is shown immediately as a PostScript figure in the bibref session.
+
+This command is supported only in the command line version.
 
 ### help
 Syntax: `help` *command*
