@@ -113,11 +113,13 @@ Usage: /snap/bibref/.../usr/local/bin/bibref [options]
  -e            show input/output to fit examples
  -a            run the addbooks command on startup
  -c            use colored output
+ -t            start TeXmacs mode
 ```
 Here
 * `-e` implies some minor changes in the command line prompt to be consistent with the example inputs and outputs.
 * `-a` immediately issues the `addbooks` command to speed up starting the work.
 * `-c` enables colored output for certain messages of the program.
+* `-t` starts the program in TeXmacs mode which allows the [TeXmacs](https://www.texmacs.org) typesetting software to communicate with bibref and make it possible to embed bibref inputs and outputs in.
 
 ### Readline support
 
