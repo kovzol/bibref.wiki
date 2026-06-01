@@ -141,19 +141,19 @@ To use the TeXmacs mode, you need to register bibref in TeXmacs in the following
 ```
 * Run TeXmacs either on command line or by starting it in your window manager.
 * Check if bibref is already registered among the session plugins (as a menu option Insert > Session > bibref):
-  <img width="560" height="701" alt="image" src="https://github.com/user-attachments/assets/6523357e-4c5c-49b3-8ceb-92e9b2286adb" />
+  <img width="560" alt="image" src="https://github.com/user-attachments/assets/6523357e-4c5c-49b3-8ceb-92e9b2286adb" />
 
   If not, selection of Tools > Update > Plugins and a restart of TeXmacs may help.
 * Try to insert a new bibref session by selecting Insert > Session > bibref. For the first start, the cache will be generated, and in the meantime you will see a bit more than 2 pages of log messages, beginning with this output:
-  <img width="1110" height="160" alt="image" src="https://github.com/user-attachments/assets/5be211ab-77d2-487d-bbbf-1c97d6fb82e8" />
+  <img width="1110" alt="image" src="https://github.com/user-attachments/assets/5be211ab-77d2-487d-bbbf-1c97d6fb82e8" />
 
   At the end, the following output is shown:
-  <img width="1132" height="588" alt="image" src="https://github.com/user-attachments/assets/43a765f3-712a-4dcc-9873-c222e6f127b5" />
+  <img width="1132" alt="image" src="https://github.com/user-attachments/assets/43a765f3-712a-4dcc-9873-c222e6f127b5" />
 
 * To avoid being informed on creation of the cache, restart TeXmacs and repeat inserting a bibref session. (In fact, you can delete any text from the generated output, so a restart is not obligatory.) Now, when inserting a bibref session the startup will be faster because the cache will already be used.
-  <img width="1092" height="222" alt="image" src="https://github.com/user-attachments/assets/00ce3f20-3a13-4a32-aafe-8fcd2f9d8001" />
+  <img width="1092" alt="image" src="https://github.com/user-attachments/assets/00ce3f20-3a13-4a32-aafe-8fcd2f9d8001" />
 
 * Try to enter some bibref commands (you can use the `TAB` key for command completion):
-  <img width="1165" height="568" alt="image" src="https://github.com/user-attachments/assets/686d118f-fc62-46aa-ae06-30adf5e65519" />
+  <img width="1165" alt="image" src="https://github.com/user-attachments/assets/686d118f-fc62-46aa-ae06-30adf5e65519" />
 
 * For further use cases please have a look at the [bibref-book](https://github.com/kovzol/bibref-book) project.
