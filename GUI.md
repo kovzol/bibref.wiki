@@ -73,11 +73,12 @@ The main menu consists of several menus.
 
 * **About bibref...**: Show a short description of the program. On Linux and Windows, the version number of the GUI is also shown.
 * **Quick tutorial...**: Show the [Quick tutorial](Quick-tutorial).
+* **Wiki...**: Show some help on a new page in the default web browser.
 * **Show available Bibles...**: Give a list of the Bible modules that are currently available via the SWORD library. All of these modules can be queried via the [lookup](Commands#lookup) command, but only a few (namely: LXX, SBLGNT and StatResGNT) can be searched via the rest of the commands.
 * **Start bibref in a web terminal...**: Open the default web browser and navigate to an online version of bibref. Note that this may take a couple of seconds, depending on your browser and your operating system.
 * **About SWORD...**: Show the version of the SWORD library being used by bibref.
 * **About Qt...**: Show the version of the Qt framework being used by bibref.
-* **Technical information...*: Show additional information on the underlying libraries being used in bibref.
+* **Technical information...**: Show additional information on the underlying libraries being used in bibref.
 
 ## The Statement Editor
 
@@ -131,4 +132,4 @@ The status row shows the current row and column position of the cursor (Row and 
 
 ### Help menu
 
-* **Blog entry**: Show some help on a new page in the default web browser.
+* **Wiki...**: Show some help on a new page in the default web browser.
