@@ -7,7 +7,7 @@ The following [statement](Statements) connects the Gospel of Matthew and two Old
 Statement Matthew-2,6 connects
  StatResGNT Matthew 2:6 (2612-2726, length 115) with
  LXX II_Samuel 5:2+95 5:2-33 (13368-13395, length 28) and
- LXX Micah 5:1 5:1-79 (6563-6627, length 65) based on
+ LXX Micah 5:1 5:1-37 (6563-6669, length 107) based on
   introduction 2:5 2:5 (2548-2611, length 64) a-z form oideeipanaytvenbhuleemthsioydaiasoytvsgargegraptaidiatoyprofhtoy that
    declares a quotation with 'γαρ γεγραπται' also
    identifies the source with 'δια του προφητου' moreover
@@ -29,7 +29,7 @@ Statement Matthew-2,6 connects
 ```
 The visualized diagram looks like this picture:
 
-<img width="624" alt="image" src="https://github.com/user-attachments/assets/a827ae30-3f45-447f-8f65-f9b1e4c7e380" />
+<img width="581" height="261" alt="image" src="https://github.com/user-attachments/assets/13115ad2-dd11-4a5a-834d-2a904a00e716" />
 
 By using this example, here is an explanation of the figure:
 
@@ -38,6 +38,7 @@ By using this example, here is an explanation of the figure:
   - The first two fragments are connecting the first two green boxes `12` and `38` from the first row, with the green boxes `12` and `34` from the second row. The yellow text colors in the second row indicate that the fragments in Micah are unique in the Old Testament. The first fragments are identical, but the second fragments differ by 38% (shown in red). Since the second fragments differ such significantly, a rather light green color is used for the box `38`.
   - The second two fragments in the first row (`18` and `9`) are connected with the box `28` from II Samuel, they differ only by 7% (shown in red). The last fragment in Matthew is, however, quite similar to the last fragment in Micah, too, and this fact is shown as another connection but with an other difference percentage (38%, also in red).
 * White boxes (`24` and `14` from Matthew and `33` and `20` from Micah) are used for letters that do not seem to appear as connected texts. It is normal to have such texts since, quite usually, the author of a New Testament book adds explanations to the quoted text, or the quotation is applied or extended to some extent.
+* Box frames are usually grey, except for those that cover the New Testament headline: they have black frames. (This unified coloration is present since December 2026.)
 
 ## Example 2
 
@@ -63,7 +64,7 @@ Statement Hebrews-2,13+11 connects
 
 The visualized diagram looks like this picture:
 
-<img width="508" alt="image" src="https://github.com/user-attachments/assets/dcbd5d2a-cb5a-443f-8391-dc19ddc05979" />
+<img width="412" height="151" alt="image" src="https://github.com/user-attachments/assets/c195c876-3c2e-4bba-9b8e-eef81416ebd9" />
 
 By using this example, here is an explanation of the figure:
 
