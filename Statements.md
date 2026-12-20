@@ -96,19 +96,19 @@ bibref has built-in algorithms to analyze the given statement:
   certain cases. In some cases, **warnings** are provided to help improving the statement.
 
 * If the statement is semantically correct, the GUI versions of bibref can create a [diagram](Statement-diagrams) to visualize the correspondences.
-  <img width="490" alt="visualize" src="https://github.com/user-attachments/assets/0e150c1a-e19e-44ae-8b43-3c5fdad59266" />
+<img width="432" height="321" alt="image" src="https://github.com/user-attachments/assets/fcdb87bc-a79b-4697-b313-3a3237a6296b" />
  
   Diagrams can be exported as [GraphViz](https://graphviz.org) files like this:
 
   ```dot
   digraph {
    nodesep=0.1;
-   node [shape=box,color="#8080ff",style=filled,height=0.4,width=0.4,fontsize=14];
+   node [shape=box,color="#c0c0c0",style=filled,height=0.4,width=0.4,fontsize=14];
    subgraph cluster_OT1 {
     tooltip=" "; style=filled; color=transparent; fillcolor="#ffff80:white";
     edge [arrowhead=none,minlen=0,tooltip=" "];
     otlabel1 [label="Exodus 20:12",color=transparent,tooltip=" "];
-    i4 [label=28,fillcolor=green,fontcolor=white,tooltip="timatonpaterasoykaithnmhtera"];
+    i4 [label=28,fillcolor="#008000",fontcolor=white,tooltip="timatonpaterasoykaithnmhtera"];
     i4;
     otlabel1->i4 [style=invis];
    }
@@ -116,12 +116,12 @@ bibref has built-in algorithms to analyze the given statement:
     tooltip=" "; style=filled; color=transparent; fillcolor="#80ffff:white";
     edge [arrowhead=none,minlen=0,tooltip=" "];
     ntlabel [label="Matthew 15:4+23",color=transparent,tooltip=" "];
-    nt0 [label=23,fontcolor="#dddddd",fillcolor="#9999ff",tooltip="ogarueoseneteilatolegvn"];
-    nt1 [label=25,tooltip="timatonpaterakaithnmhtera",fillcolor="#009200",fontcolor=white];
+    nt0 [label=23,fontcolor="#eeeeee",fillcolor="#9999ff",tooltip="ogarueoseneteilatolegvn"];
+    nt1 [label=25,tooltip="timatonpaterakaithnmhtera",color=black,fillcolor="#009200",fontcolor=white];
     nt0->nt1;
     ntlabel->nt0 [style=invis];
    }
-   nt1->i4 [arrowhead=vee,tooltip=" ",headlabel="15%",fontcolor=red,labeldistance=3,fontsize=12,headtooltip=" ",constraint=0,color=green];
+   nt1->i4 [arrowhead=vee,tooltip=" ",headlabel="15%",fontcolor=red,labeldistance=3,fontsize=12,headtooltip=" ",constraint=0,color="#008000"];
    ntlabel->otlabel1 [style=invis];
   }
   ```
