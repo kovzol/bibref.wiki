@@ -1,6 +1,8 @@
 ![build](https://github.com/kovzol/bibref/workflows/build/badge.svg)
 
-Note: Building bibref from source has the advantage that arbitrary SWORD modules can be used for the [lookup](Commands#lookup) command. However, the index database (for instance, to support the commands [lookupN](Commands#lookupN)) will always be created only for the modules LXX, SBLGNT and StatResGNT when issuing an [addbooks](Commands#addbooks) command. The packaged versions (provided among the [Releases](https://github.com/kovzol/bibref/releases)) usually include only these modules and the KJV edition.
+Note 1: Building bibref from source has the advantage that arbitrary SWORD modules can be used for the [lookup](Commands#lookup) command. However, the index database (for instance, to support the commands [lookupN](Commands#lookupN)) will always be created only for the modules LXX, SBLGNT and StatResGNT when issuing an [addbooks](Commands#addbooks) command. The packaged versions (provided among the [Releases](https://github.com/kovzol/bibref/releases)) usually include only these modules and the KJV edition.
+
+Note 2: bibref is officially built via [Docker](https://www.docker.com/) scripts. See the [docker folder](https://github.com/kovzol/bibref/blob/master/docker) to learn more about this.
 
 ## GUI version
 
