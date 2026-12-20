@@ -64,3 +64,31 @@ The options have the following meaning:
 #### Auto-indentation of a BRST file
 
 * `./pbrst-cli -U test.brst` prints the input file in auto-indented format on stdout. Comments (written after hashmarks) will be removed.
+
+## getrefs-all.sh
+
+The command line tool `getrefs-all.sh` is located in the [examples](https://github.com/kovzol/bibref/tree/master/examples) folder. It helps obtain all plausible quotations that have a verbatim match. It explicitly calls the [getrefs](Commands#getrefs) command for each book of the LXX.
+
+### Usage
+
+A quick summary for the usage of the tool can be run by issuing `./getrefs-all.sh -h`. It gives the following output:
+
+```
+$ ./getrefs-all.sh -h
+Usage: ./getrefs-all.sh [-h] [-1 | -2] [-d | -D] [-b BIBREF] [-g GNT] [-o OUTPUT] [-p THREADS] [-s | -S]
+
+Obtain all getrefs entries. A complete run may take several hours.
+
+Options:
+  -h          Show this help and exit
+  -1          do in one turn (may need up to 4x more memory; use with care)
+  -2          Process in two parts (default)
+  -d          Exclude Odes (default)
+  -D          Include Odes
+  -b BIBREF   Path to the bibref executable (default: bibref)
+  -g GNT      Greek New Testament module (default: SBLGNT)
+  -o OUTPUT   Output CSV file (default: getrefs-all.csv)
+  -p THREADS  Run up to THREADS getrefs commands in parallel (default: 1; use with care)
+  -S          Sort the CSV alphabetically and remove duplicate rows (default)
+  -s          Do not sort or remove duplicate rows
+```
