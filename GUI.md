@@ -108,7 +108,7 @@ The status row shows the current row and column position of the cursor (Row and 
 
 * **Parse**: Parse the statement in the editor area, open a popup dialog window, and give a short summary of the number successful checks of the line-by-line analysis, and also give the number of warnings and errors.
 
-<img width="652" alt="image" src="https://github.com/user-attachments/assets/b5ceb7cd-ed18-4115-981c-510eb0cf07e9" />
+<img width="652" height="259" alt="image" src="https://github.com/user-attachments/assets/98acfed6-4b0f-4e00-8b58-29630158e745" />
 
   If there are no errors, the following options are shown:
 
